@@ -1,0 +1,6242 @@
+[
+ {
+  "name": "(2E)-2-benzylidenehexanal",
+  "zh_hant": "α-丁基肉桂醛",
+  "zh_hans": "α-丁基肉桂醛",
+  "cas": "7492-44-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/2e-2-benzylidenehexanal"
+ },
+ {
+  "name": "(E)-2-Hexenal",
+  "zh_hant": "反-2-己烯醛",
+  "zh_hans": "反-2-己烯醛",
+  "cas": "6728-26-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/e-2-hexenal"
+ },
+ {
+  "name": "(Z)-Isogeranic acid",
+  "zh_hant": "(Z)-異香葉酸",
+  "zh_hans": "(Z)-异香叶酸",
+  "cas": "85916-85-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/z-isogeranic-acid"
+ },
+ {
+  "name": "2,3-Diethylpyrazine",
+  "zh_hant": "2,3-二乙基吡嗪",
+  "zh_hans": "2,3-二乙基吡嗪",
+  "cas": "15707-24-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/2-3-diethylpyrazine"
+ },
+ {
+  "name": "2,4-Decadienal",
+  "zh_hant": "2,4-癸二烯醛",
+  "zh_hans": "2,4-癸二烯醛",
+  "cas": "2363-88-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/2-4-decadienal"
+ },
+ {
+  "name": "2-Acetylpyrazine",
+  "zh_hant": "2-乙醯基吡嗪",
+  "zh_hans": "2-乙酰基吡嗪",
+  "cas": "22047-25-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/2-acetylpyrazine"
+ },
+ {
+  "name": "2-Ethyl-3-methylpyrazine",
+  "zh_hant": "2-乙基-3-甲基吡嗪",
+  "zh_hans": "2-乙基-3-甲基吡嗪",
+  "cas": "15707-23-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/2-ethyl-3-methylpyrazine"
+ },
+ {
+  "name": "2-Ethylhexanol",
+  "zh_hant": "2-乙基己醇",
+  "zh_hans": "2-乙基己醇",
+  "cas": "104-76-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/2-ethylhexanol"
+ },
+ {
+  "name": "2-Isopropyl-4-methylthiazole",
+  "zh_hant": "2-異丙基-4-甲基噻唑",
+  "zh_hans": "2-异丙基-4-甲基噻唑",
+  "cas": "15679-13-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/2-isopropyl-4-methylthiazole"
+ },
+ {
+  "name": "2-Methylbutyric acid",
+  "zh_hant": "2-甲基丁酸",
+  "zh_hans": "2-甲基丁酸",
+  "cas": "116-53-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/2-methylbutyric-acid"
+ },
+ {
+  "name": "2-Undecenal",
+  "zh_hant": "2-十一烯醛",
+  "zh_hans": "2-十一烯醛",
+  "cas": "2463-77-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/2-undecenal"
+ },
+ {
+  "name": "3-Octanol",
+  "zh_hant": "3-辛醇",
+  "zh_hans": "3-辛醇",
+  "cas": "589-98-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/3-octanol"
+ },
+ {
+  "name": "3-Propylphenol",
+  "zh_hant": "3-丙基苯酚",
+  "zh_hans": "3-丙基苯酚",
+  "cas": "621-27-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/3-propylphenol"
+ },
+ {
+  "name": "4-Ethylguaiacol",
+  "zh_hant": "4-乙基癒創木酚",
+  "zh_hans": "4-乙基愈创木酚",
+  "cas": "2785-89-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/4-ethylguaiacol"
+ },
+ {
+  "name": "4-Ethyloctanal",
+  "zh_hant": "4-乙基辛醛",
+  "zh_hans": "4-乙基辛醛",
+  "cas": "58475-04-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/4-ethyloctanal"
+ },
+ {
+  "name": "4-Isopropylcyclohexanol",
+  "zh_hant": "對異丙基環己醇",
+  "zh_hans": "对异丙基环己醇",
+  "cas": "4621-04-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/4-isopropylcyclohexanol"
+ },
+ {
+  "name": "4-Methyl-2-propyl-1,3-oxathiane",
+  "zh_hant": "4-甲基-2-丙基-1,3-氧硫雜環己烷",
+  "zh_hans": "4-甲基-2-丙基-1,3-氧硫杂环己烷",
+  "cas": "1064678-08-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/4-methyl-2-propyl-1-3-oxathiane"
+ },
+ {
+  "name": "4-methyl-3-pentyl-2(5H)furanone",
+  "zh_hant": "4-甲基-3-戊基-2(5H)-呋喃酮",
+  "zh_hans": "4-甲基-3-戊基-2(5H)-呋喃酮",
+  "cas": "142227-90-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/4-methyl-3-pentyl-2-5h-furanone"
+ },
+ {
+  "name": "4-Methylbenzaldehyde",
+  "zh_hant": "4-甲基苯甲醛",
+  "zh_hans": "4-甲基苯甲醛",
+  "cas": "104-87-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/4-methylbenzaldehyde"
+ },
+ {
+  "name": "4-Propan-2-ylcyclohex-3-ene-1-carboxylic acid",
+  "zh_hant": "4-異丙基環己-3-烯-1-甲酸",
+  "zh_hans": "4-异丙基环己-3-烯-1-甲酸",
+  "cas": "71298-42-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/4-propan-2-ylcyclohex-3-ene-1-carboxylic-acid"
+ },
+ {
+  "name": "4-tert-Butylcyclohexanol",
+  "zh_hant": "對第三丁基環己醇",
+  "zh_hans": "对叔丁基环己醇",
+  "cas": "98-52-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/4-tert-butylcyclohexanol"
+ },
+ {
+  "name": "5-Methylfurfural",
+  "zh_hant": "5-甲基糠醛",
+  "zh_hans": "5-甲基糠醛",
+  "cas": "620-02-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/5-methylfurfural"
+ },
+ {
+  "name": "8-ethyl-1-oxaspiro[4.5]decan-2-one",
+  "zh_hant": "8-乙基-1-氧雜螺[4.5]癸-2-酮",
+  "zh_hans": "8-乙基-1-氧杂螺[4.5]癸-2-酮",
+  "cas": "91069-40-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/8-ethyl-1-oxaspiro-4-5-decan-2-one"
+ },
+ {
+  "name": "9-Decenal",
+  "zh_hant": "9-癸烯醛",
+  "zh_hans": "9-癸烯醛",
+  "cas": "39770-05-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/9-decenal"
+ },
+ {
+  "name": "Acalea",
+  "zh_hant": "2-[(4-甲基苯基)亞甲基]庚醛",
+  "zh_hans": "2-[(4-甲基苯基)亚甲基]庚醛",
+  "cas": "84697-09-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/acalea"
+ },
+ {
+  "name": "Acetal",
+  "zh_hant": "乙醛縮二乙醇",
+  "zh_hans": "乙醛二乙缩醛",
+  "cas": "105-57-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/acetal"
+ },
+ {
+  "name": "Acetal CD",
+  "zh_hant": "苯乙醛甘油縮醛",
+  "zh_hans": "苯乙醛甘油缩醛",
+  "cas": "29895-73-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/acetal-cd"
+ },
+ {
+  "name": "Acetaldehyde",
+  "zh_hant": "乙醛",
+  "zh_hans": "乙醛",
+  "cas": "75-07-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/acetaldehyde"
+ },
+ {
+  "name": "Acetanisole",
+  "zh_hant": "對甲氧基苯乙酮",
+  "zh_hans": "对甲氧基苯乙酮",
+  "cas": "100-06-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/acetanisole"
+ },
+ {
+  "name": "Acetic Acid",
+  "zh_hant": "醋酸",
+  "zh_hans": "醋酸",
+  "cas": "64-19-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/acetic-acid"
+ },
+ {
+  "name": "Acetoin",
+  "zh_hant": "乙偶姻",
+  "zh_hans": "乙偶姻",
+  "cas": "513-86-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/acetoin"
+ },
+ {
+  "name": "Acetophenone",
+  "zh_hant": "苯乙酮",
+  "zh_hans": "苯乙酮",
+  "cas": "98-86-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/acetophenone"
+ },
+ {
+  "name": "Acetylpropionyl",
+  "zh_hant": "2,3-戊二酮",
+  "zh_hans": "2,3-戊二酮",
+  "cas": "600-14-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/acetylpropionyl"
+ },
+ {
+  "name": "Adoxal",
+  "zh_hant": "三甲基十一烯醛",
+  "zh_hans": "三甲基十一烯醛",
+  "cas": "141-13-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/adoxal"
+ },
+ {
+  "name": "Agrumen aldehyde",
+  "zh_hant": "3,5-二甲基-3-環己烯甲醛",
+  "zh_hans": "3,5-二甲基-3-环己烯甲醛",
+  "cas": "68039-48-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/agrumen-aldehyde"
+ },
+ {
+  "name": "Aldehyde C-11 Moa",
+  "zh_hant": "2-甲基癸醛",
+  "zh_hans": "2-甲基癸醛",
+  "cas": "19009-56-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aldehyde-c-11-moa"
+ },
+ {
+  "name": "Aldehyde C-11 undecylenic",
+  "zh_hant": "10-十一烯醛",
+  "zh_hans": "10-十一烯醛",
+  "cas": "112-45-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aldehyde-c-11-undecylenic"
+ },
+ {
+  "name": "Aldehyde C-11 Undecylic",
+  "zh_hant": "十一醛",
+  "zh_hans": "十一醛",
+  "cas": "112-44-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aldehyde-c-11-undecylic"
+ },
+ {
+  "name": "Aldehyde C-12 Lauric",
+  "zh_hant": "十二醛",
+  "zh_hans": "十二醛",
+  "cas": "112-54-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aldehyde-c-12-lauric"
+ },
+ {
+  "name": "Aldehyde C-12 MNA",
+  "zh_hant": "甲基壬基乙醛",
+  "zh_hans": "甲基壬基乙醛",
+  "cas": "110-41-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aldehyde-c-12-mna"
+ },
+ {
+  "name": "Aldehyde C-9",
+  "zh_hant": "壬醛",
+  "zh_hans": "壬醛",
+  "cas": "124-19-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aldehyde-c-9"
+ },
+ {
+  "name": "Aldehyde iso C-11",
+  "zh_hant": "異十一烯醛",
+  "zh_hans": "异十一烯醛",
+  "cas": "1337-83-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aldehyde-iso-c-11"
+ },
+ {
+  "name": "Aldehyde Supra",
+  "zh_hant": "9-十一烯醛",
+  "zh_hans": "9-十一烯醛",
+  "cas": "143-14-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aldehyde-supra"
+ },
+ {
+  "name": "Alicate",
+  "zh_hant": "乙酸二甲基庚酯",
+  "zh_hans": "乙酸二甲基庚酯",
+  "cas": "10250-45-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alicate"
+ },
+ {
+  "name": "Allspice essential oil",
+  "zh_hant": "多香果油",
+  "zh_hans": "众香果油",
+  "cas": "8006-77-7",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/allspice-essential-oil"
+ },
+ {
+  "name": "Allyl Amyl Glycolate",
+  "zh_hant": "格蓬酯",
+  "zh_hans": "格蓬酯",
+  "cas": "67634-00-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/allyl-amyl-glycolate"
+ },
+ {
+  "name": "Allyl caproate",
+  "zh_hant": "己酸烯丙酯",
+  "zh_hans": "己酸烯丙酯",
+  "cas": "123-68-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/allyl-caproate"
+ },
+ {
+  "name": "Allyl cyclohexyloxyacetate",
+  "zh_hant": "環格蓬酯",
+  "zh_hans": "环格蓬酯",
+  "cas": "68901-15-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/allyl-cyclohexyloxyacetate"
+ },
+ {
+  "name": "Allyl cyclohexylpropionate",
+  "zh_hant": "環己基丙酸烯丙酯",
+  "zh_hans": "环己基丙酸烯丙酯",
+  "cas": "2705-87-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/allyl-cyclohexylpropionate"
+ },
+ {
+  "name": "Allyl heptanoate",
+  "zh_hant": "庚酸烯丙酯",
+  "zh_hans": "庚酸烯丙酯",
+  "cas": "142-19-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/allyl-heptanoate"
+ },
+ {
+  "name": "Allyl ionone",
+  "zh_hant": "烯丙基紫羅蘭酮",
+  "zh_hans": "烯丙基紫罗兰酮",
+  "cas": "79-78-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/allyl-ionone"
+ },
+ {
+  "name": "Allyl phenoxyacetate",
+  "zh_hant": "苯氧乙酸烯丙酯",
+  "zh_hans": "苯氧乙酸烯丙酯",
+  "cas": "7493-74-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/allyl-phenoxyacetate"
+ },
+ {
+  "name": "alpha-Cedrene",
+  "zh_hant": "α-雪松烯",
+  "zh_hans": "α-雪松烯",
+  "cas": "469-61-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-cedrene"
+ },
+ {
+  "name": "alpha-Damascone",
+  "zh_hant": "甲位突厥酮",
+  "zh_hans": "甲位突厥酮",
+  "cas": "24720-09-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-damascone"
+ },
+ {
+  "name": "alpha-Farnesene",
+  "zh_hant": "α-法呢烯",
+  "zh_hans": "α-法呢烯",
+  "cas": "502-61-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-farnesene"
+ },
+ {
+  "name": "alpha-Guaiene",
+  "zh_hant": "α-癒創木烯",
+  "zh_hans": "α-愈创木烯",
+  "cas": "3691-12-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-guaiene"
+ },
+ {
+  "name": "alpha-Ionone",
+  "zh_hant": "α-紫羅蘭酮",
+  "zh_hans": "α-紫罗兰酮",
+  "cas": "127-41-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-ionone"
+ },
+ {
+  "name": "alpha-Irone",
+  "zh_hant": "α-鳶尾酮",
+  "zh_hans": "α-鸢尾酮",
+  "cas": "79-69-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-irone"
+ },
+ {
+  "name": "alpha-Isomethyl ionone",
+  "zh_hant": "α-異甲基紫羅蘭酮",
+  "zh_hans": "α-异甲基紫罗兰酮",
+  "cas": "127-51-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-isomethyl-ionone"
+ },
+ {
+  "name": "alpha-Methyl ionone",
+  "zh_hant": "α-甲基紫羅蘭酮",
+  "zh_hans": "α-甲基紫罗兰酮",
+  "cas": "127-42-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-methyl-ionone"
+ },
+ {
+  "name": "alpha-Phellandrene",
+  "zh_hant": "α-水芹烯",
+  "zh_hans": "α-水芹烯",
+  "cas": "4221-98-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-phellandrene"
+ },
+ {
+  "name": "alpha-Pinene",
+  "zh_hant": "α-蒎烯",
+  "zh_hans": "α-蒎烯",
+  "cas": "80-56-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-pinene"
+ },
+ {
+  "name": "alpha-Sinensal",
+  "zh_hant": "α-甜橙醛",
+  "zh_hans": "α-甜橙醛",
+  "cas": "17909-77-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-sinensal"
+ },
+ {
+  "name": "alpha-Terpinene",
+  "zh_hant": "α-萜品烯",
+  "zh_hans": "α-松油烯",
+  "cas": "99-86-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-terpinene"
+ },
+ {
+  "name": "alpha-Terpineol",
+  "zh_hant": "α-萜品醇",
+  "zh_hans": "α-松油醇",
+  "cas": "98-55-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-terpineol"
+ },
+ {
+  "name": "alpha-Vetivone",
+  "zh_hant": "α-岩蘭草酮",
+  "zh_hans": "α-香根草酮",
+  "cas": "15764-04-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/alpha-vetivone"
+ },
+ {
+  "name": "Amber Core",
+  "zh_hant": "琥珀芯",
+  "zh_hans": "琥珀芯",
+  "cas": "139504-68-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amber-core"
+ },
+ {
+  "name": "Amber Xtreme",
+  "zh_hant": "極致龍涎",
+  "zh_hans": "极致龙涎",
+  "cas": "476332-65-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amber-xtreme"
+ },
+ {
+  "name": "Ambergris tincture",
+  "zh_hant": "龍涎香酊",
+  "zh_hans": "龙涎香酊",
+  "cas": "8038-65-1",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/ambergris-tincture"
+ },
+ {
+  "name": "Amberketal",
+  "zh_hant": "龍涎縮醛",
+  "zh_hans": "龙涎缩醛",
+  "cas": "57345-19-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amberketal"
+ },
+ {
+  "name": "Ambrettolide",
+  "zh_hant": "黃葵內酯",
+  "zh_hans": "黄葵内酯",
+  "cas": "28645-51-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ambrettolide"
+ },
+ {
+  "name": "Ambrinol",
+  "zh_hant": "龍涎醇",
+  "zh_hans": "龙涎醇",
+  "cas": "41199-19-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ambrinol"
+ },
+ {
+  "name": "Ambrocenide",
+  "zh_hant": "帝王龍涎",
+  "zh_hans": "帝王龙涎",
+  "cas": "211299-54-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ambrocenide"
+ },
+ {
+  "name": "Ambroxan",
+  "zh_hant": "降龍涎香醚",
+  "zh_hans": "降龙涎香醚",
+  "cas": "6790-58-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ambroxan"
+ },
+ {
+  "name": "Amyl alcohol",
+  "zh_hant": "戊醇",
+  "zh_hans": "戊醇",
+  "cas": "71-41-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amyl-alcohol"
+ },
+ {
+  "name": "Amyl benzoate",
+  "zh_hant": "苯甲酸戊酯",
+  "zh_hans": "苯甲酸戊酯",
+  "cas": "2049-96-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amyl-benzoate"
+ },
+ {
+  "name": "Amyl butyrate",
+  "zh_hant": "丁酸戊酯",
+  "zh_hans": "丁酸戊酯",
+  "cas": "540-18-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amyl-butyrate"
+ },
+ {
+  "name": "Amyl cinnamic aldehyde",
+  "zh_hant": "甲位戊基桂醛",
+  "zh_hans": "甲位戊基桂醛",
+  "cas": "122-40-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amyl-cinnamic-aldehyde"
+ },
+ {
+  "name": "Amyl propionate",
+  "zh_hant": "丙酸戊酯",
+  "zh_hans": "丙酸戊酯",
+  "cas": "624-54-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amyl-propionate"
+ },
+ {
+  "name": "Amyl salicylate",
+  "zh_hant": "水楊酸戊酯",
+  "zh_hans": "水杨酸戊酯",
+  "cas": "2050-08-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amyl-salicylate"
+ },
+ {
+  "name": "Amyl valerate",
+  "zh_hant": "戊酸戊酯",
+  "zh_hans": "戊酸戊酯",
+  "cas": "2173-56-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amyl-valerate"
+ },
+ {
+  "name": "Amyl vinyl carbinol",
+  "zh_hant": "1-辛烯-3-醇",
+  "zh_hans": "1-辛烯-3-醇",
+  "cas": "3391-86-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amyl-vinyl-carbinol"
+ },
+ {
+  "name": "Amyris essential oil",
+  "zh_hant": "阿米香樹油",
+  "zh_hans": "脂檀油",
+  "cas": "8015-65-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/amyris-essential-oil"
+ },
+ {
+  "name": "Anapear",
+  "zh_hant": "(4E)-4,7-辛二烯酸甲酯",
+  "zh_hans": "(4E)-4,7-辛二烯酸甲酯",
+  "cas": "189440-77-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/anapear"
+ },
+ {
+  "name": "Anethole",
+  "zh_hant": "茴香腦",
+  "zh_hans": "茴香脑",
+  "cas": "104-46-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/anethole"
+ },
+ {
+  "name": "Angelica root essential oil",
+  "zh_hant": "歐白芷根油",
+  "zh_hans": "欧白芷根油",
+  "cas": "8015-64-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/angelica-root-essential-oil"
+ },
+ {
+  "name": "Anisaldehyde",
+  "zh_hant": "大茴香醛",
+  "zh_hans": "大茴香醛",
+  "cas": "123-11-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/anisaldehyde"
+ },
+ {
+  "name": "Anise essential oil",
+  "zh_hant": "洋茴香油",
+  "zh_hans": "大茴香油",
+  "cas": "8007-70-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/anise-essential-oil"
+ },
+ {
+  "name": "Anisyl alcohol",
+  "zh_hant": "茴香醇",
+  "zh_hans": "茴香醇",
+  "cas": "105-13-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/anisyl-alcohol"
+ },
+ {
+  "name": "Aphermate",
+  "zh_hant": "甲酸-α,3,3-三甲基環己基甲酯",
+  "zh_hans": "甲酸-α,3,3-三甲基环己基甲酯",
+  "cas": "25225-08-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aphermate"
+ },
+ {
+  "name": "Aprifloren",
+  "zh_hant": "3-甲基-γ-癸內酯",
+  "zh_hans": "3-甲基-γ-癸内酯",
+  "cas": "67663-01-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aprifloren"
+ },
+ {
+  "name": "Apritone",
+  "zh_hant": "杏酮",
+  "zh_hans": "杏酮",
+  "cas": "68133-79-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/apritone"
+ },
+ {
+  "name": "Armoise essential oil",
+  "zh_hant": "艾草油",
+  "zh_hans": "艾蒿油",
+  "cas": "68991-20-8",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/armoise-essential-oil"
+ },
+ {
+  "name": "Aurantiol",
+  "zh_hant": "橙花素",
+  "zh_hans": "橙花素",
+  "cas": "89-43-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aurantiol"
+ },
+ {
+  "name": "Aurelione",
+  "zh_hant": "異麝香烯酮",
+  "zh_hans": "异麝香烯酮",
+  "cas": "88642-03-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/aurelione"
+ },
+ {
+  "name": "Azarbre",
+  "zh_hant": "杜鵑酮",
+  "zh_hans": "杜鹃酮",
+  "cas": "68845-36-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/azarbre"
+ },
+ {
+  "name": "Azurone",
+  "zh_hant": "7-(3-甲基丁基)-2H-1,5-苯並二氧雜環庚烯-3(4H)-酮",
+  "zh_hans": "7-(3-甲基丁基)-2H-1,5-苯并二氧杂环庚烯-3(4H)-酮",
+  "cas": "362467-67-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/azurone"
+ },
+ {
+  "name": "Bacdanol",
+  "zh_hant": "檀香208",
+  "zh_hans": "檀香208",
+  "cas": "28219-61-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/bacdanol"
+ },
+ {
+  "name": "Basil essential oil",
+  "zh_hant": "羅勒油",
+  "zh_hans": "罗勒油",
+  "cas": "8015-73-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/basil-essential-oil"
+ },
+ {
+  "name": "Bay leaf essential oil",
+  "zh_hant": "西印度月桂油",
+  "zh_hans": "西印度月桂叶油",
+  "cas": "8006-78-8",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/bay-leaf-essential-oil"
+ },
+ {
+  "name": "Benzaldehyde",
+  "zh_hant": "苯甲醛",
+  "zh_hans": "苯甲醛",
+  "cas": "100-52-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzaldehyde"
+ },
+ {
+  "name": "Benzoic acid",
+  "zh_hant": "苯甲酸",
+  "zh_hans": "苯甲酸",
+  "cas": "65-85-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzoic-acid"
+ },
+ {
+  "name": "Benzoin Siam resinoid",
+  "zh_hant": "暹羅安息香樹脂",
+  "zh_hans": "暹罗安息香树脂",
+  "cas": "9000-72-0",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/benzoin-siam-resinoid"
+ },
+ {
+  "name": "Benzoin Sumatra resinoid",
+  "zh_hant": "蘇門答臘安息香樹脂",
+  "zh_hans": "苏门答腊安息香树脂",
+  "cas": "9000-05-9",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/benzoin-sumatra-resinoid"
+ },
+ {
+  "name": "Benzophenone",
+  "zh_hant": "二苯甲酮",
+  "zh_hans": "二苯甲酮",
+  "cas": "119-61-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzophenone"
+ },
+ {
+  "name": "Benzyl acetate",
+  "zh_hant": "乙酸苄酯",
+  "zh_hans": "乙酸苄酯",
+  "cas": "140-11-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzyl-acetate"
+ },
+ {
+  "name": "Benzyl alcohol",
+  "zh_hant": "苯甲醇",
+  "zh_hans": "苯甲醇",
+  "cas": "100-51-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzyl-alcohol"
+ },
+ {
+  "name": "Benzyl benzoate",
+  "zh_hant": "苯甲酸苄酯",
+  "zh_hans": "苯甲酸苄酯",
+  "cas": "120-51-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzyl-benzoate"
+ },
+ {
+  "name": "Benzyl cinnamate",
+  "zh_hant": "肉桂酸苄酯",
+  "zh_hans": "肉桂酸苄酯",
+  "cas": "103-41-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzyl-cinnamate"
+ },
+ {
+  "name": "Benzyl isobutyrate",
+  "zh_hant": "異丁酸苄酯",
+  "zh_hans": "异丁酸苄酯",
+  "cas": "103-28-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzyl-isobutyrate"
+ },
+ {
+  "name": "Benzyl isoeugenol",
+  "zh_hant": "苄基異丁香酚",
+  "zh_hans": "苄基异丁香酚",
+  "cas": "120-11-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzyl-isoeugenol"
+ },
+ {
+  "name": "Benzyl phenylacetate",
+  "zh_hant": "苯乙酸苄酯",
+  "zh_hans": "苯乙酸苄酯",
+  "cas": "102-16-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzyl-phenylacetate"
+ },
+ {
+  "name": "Benzyl propionate",
+  "zh_hant": "丙酸苄酯",
+  "zh_hans": "丙酸苄酯",
+  "cas": "122-63-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzyl-propionate"
+ },
+ {
+  "name": "Benzyl salicylate",
+  "zh_hant": "水楊酸苄酯",
+  "zh_hans": "水杨酸苄酯",
+  "cas": "118-58-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzyl-salicylate"
+ },
+ {
+  "name": "Benzylacetone",
+  "zh_hant": "苄基丙酮",
+  "zh_hans": "苄基丙酮",
+  "cas": "2550-26-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/benzylacetone"
+ },
+ {
+  "name": "Bergamot essential oil",
+  "zh_hant": "香檸檬油",
+  "zh_hans": "香柠檬油",
+  "cas": "8007-75-8",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/bergamot-essential-oil"
+ },
+ {
+  "name": "Bergamot Oil FCF",
+  "zh_hant": "香檸檬油（去呋喃香豆素）",
+  "zh_hans": "香柠檬油（去呋喃香豆素）",
+  "cas": "68648-33-9",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/bergamot-oil-fcf"
+ },
+ {
+  "name": "Bergamyl acetate",
+  "zh_hant": "乙酸月桂烯酯",
+  "zh_hans": "乙酸月桂烯酯",
+  "cas": "1118-39-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/bergamyl-acetate"
+ },
+ {
+  "name": "Berryflor",
+  "zh_hant": "6-乙醯氧基己酸乙酯",
+  "zh_hans": "6-乙酰氧基己酸乙酯",
+  "cas": "104986-28-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/berryflor"
+ },
+ {
+  "name": "beta-Bisabolene",
+  "zh_hant": "β-紅沒藥烯",
+  "zh_hans": "β-红没药烯",
+  "cas": "495-61-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-bisabolene"
+ },
+ {
+  "name": "beta-Caryophyllene",
+  "zh_hant": "β-石竹烯",
+  "zh_hans": "β-石竹烯",
+  "cas": "87-44-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-caryophyllene"
+ },
+ {
+  "name": "beta-Cyclocitral",
+  "zh_hant": "β-環檸檬醛",
+  "zh_hans": "β-环柠檬醛",
+  "cas": "432-25-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-cyclocitral"
+ },
+ {
+  "name": "beta-Damascone",
+  "zh_hant": "乙位突厥酮",
+  "zh_hans": "乙位突厥酮",
+  "cas": "23726-91-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-damascone"
+ },
+ {
+  "name": "beta-Elemene",
+  "zh_hant": "β-欖香烯",
+  "zh_hans": "β-榄香烯",
+  "cas": "515-13-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-elemene"
+ },
+ {
+  "name": "beta-Ionol",
+  "zh_hant": "β-紫羅蘭醇",
+  "zh_hans": "β-紫罗兰醇",
+  "cas": "22029-76-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-ionol"
+ },
+ {
+  "name": "beta-Ionone",
+  "zh_hant": "β-紫羅蘭酮",
+  "zh_hans": "β-紫罗兰酮",
+  "cas": "14901-07-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-ionone"
+ },
+ {
+  "name": "beta-Ocimene",
+  "zh_hant": "β-羅勒烯",
+  "zh_hans": "β-罗勒烯",
+  "cas": "13877-91-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-ocimene"
+ },
+ {
+  "name": "beta-Phellandrene",
+  "zh_hant": "β-水芹烯",
+  "zh_hans": "β-水芹烯",
+  "cas": "555-10-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-phellandrene"
+ },
+ {
+  "name": "beta-Pinene",
+  "zh_hant": "β-蒎烯",
+  "zh_hans": "β-蒎烯",
+  "cas": "127-91-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-pinene"
+ },
+ {
+  "name": "beta-Santalol",
+  "zh_hant": "β-檀香醇",
+  "zh_hans": "β-檀香醇",
+  "cas": "77-42-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-santalol"
+ },
+ {
+  "name": "beta-Vetivone",
+  "zh_hant": "β-岩蘭草酮",
+  "zh_hans": "β-香根草酮",
+  "cas": "18444-79-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/beta-vetivone"
+ },
+ {
+  "name": "BHT",
+  "zh_hant": "二丁基羥基甲苯",
+  "zh_hans": "2,6-二叔丁基对甲酚",
+  "cas": "128-37-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/bht"
+ },
+ {
+  "name": "Bicyclononalactone",
+  "zh_hant": "八氫香豆素",
+  "zh_hans": "八氢香豆素",
+  "cas": "4430-31-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/bicyclononalactone"
+ },
+ {
+  "name": "Birch tar essential oil (rectified)",
+  "zh_hant": "精餾樺焦油",
+  "zh_hans": "精馏桦焦油",
+  "cas": "8001-88-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/birch-tar-essential-oil-rectified"
+ },
+ {
+  "name": "Bitter almond essential oil",
+  "zh_hant": "苦杏仁油",
+  "zh_hans": "苦杏仁油",
+  "cas": "8013-76-1",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/bitter-almond-essential-oil"
+ },
+ {
+  "name": "Bitter orange peel essential oil",
+  "zh_hant": "苦橙油",
+  "zh_hans": "苦橙油",
+  "cas": "68916-04-1",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/bitter-orange-peel-essential-oil"
+ },
+ {
+  "name": "Black pepper essential oil",
+  "zh_hant": "黑胡椒油",
+  "zh_hans": "黑胡椒油",
+  "cas": "8006-82-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/black-pepper-essential-oil"
+ },
+ {
+  "name": "Blackcurrant bud absolute",
+  "zh_hant": "黑醋栗花苞原精",
+  "zh_hans": "黑加仑芽净油",
+  "cas": "97676-19-2",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/blackcurrant-bud-absolute"
+ },
+ {
+  "name": "Boisambrene Forte",
+  "zh_hant": "龍涎木香",
+  "zh_hans": "龙涎木香",
+  "cas": "58567-11-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/boisambrene-forte"
+ },
+ {
+  "name": "Boisiris",
+  "zh_hant": "2-乙氧基-2,6,6-三甲基-9-亞甲基雙環[3.3.1]壬烷",
+  "zh_hans": "2-乙氧基-2,6,6-三甲基-9-亚甲基双环[3.3.1]壬烷",
+  "cas": "68845-00-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/boisiris"
+ },
+ {
+  "name": "Bornafix",
+  "zh_hant": "2-甲基-3-[(1,7,7-三甲基雙環[2.2.1]庚-2-基)氧基]-1-丙醇",
+  "zh_hans": "2-甲基-3-[(1,7,7-三甲基双环[2.2.1]庚-2-基)氧基]-1-丙醇",
+  "cas": "128119-70-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/bornafix"
+ },
+ {
+  "name": "Borneol",
+  "zh_hant": "龍腦",
+  "zh_hans": "龙脑",
+  "cas": "507-70-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/borneol"
+ },
+ {
+  "name": "Bornyl Acetate",
+  "zh_hant": "乙酸龍腦酯",
+  "zh_hans": "乙酸龙脑酯",
+  "cas": "76-49-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/bornyl-acetate"
+ },
+ {
+  "name": "Bourgeonal",
+  "zh_hant": "波潔紅醛",
+  "zh_hans": "波洁红醛",
+  "cas": "18127-01-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/bourgeonal"
+ },
+ {
+  "name": "Brahmanol",
+  "zh_hant": "2-甲基-4-(2,2,3-三甲基環戊-3-烯-1-基)丁-1-醇",
+  "zh_hans": "2-甲基-4-(2,2,3-三甲基环戊-3-烯-1-基)丁-1-醇",
+  "cas": "72089-08-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/brahmanol"
+ },
+ {
+  "name": "Buchu essential oil",
+  "zh_hant": "布枯葉油",
+  "zh_hans": "布枯叶油",
+  "cas": "68650-46-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/buchu-essential-oil"
+ },
+ {
+  "name": "Butyl acetate",
+  "zh_hant": "乙酸丁酯",
+  "zh_hans": "乙酸丁酯",
+  "cas": "123-86-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/butyl-acetate"
+ },
+ {
+  "name": "Butyl benzoate",
+  "zh_hant": "苯甲酸丁酯",
+  "zh_hans": "苯甲酸丁酯",
+  "cas": "136-60-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/butyl-benzoate"
+ },
+ {
+  "name": "Butyl butyrate",
+  "zh_hant": "丁酸丁酯",
+  "zh_hans": "丁酸丁酯",
+  "cas": "109-21-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/butyl-butyrate"
+ },
+ {
+  "name": "Butyl Butyryllactate",
+  "zh_hant": "丁醯乳酸丁酯",
+  "zh_hans": "丁酰乳酸丁酯",
+  "cas": "7492-70-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/butyl-butyryllactate"
+ },
+ {
+  "name": "Butyl isovalerate",
+  "zh_hant": "異戊酸丁酯",
+  "zh_hans": "异戊酸丁酯",
+  "cas": "109-19-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/butyl-isovalerate"
+ },
+ {
+  "name": "Butyl quinoline secondary",
+  "zh_hant": "第二丁基喹啉",
+  "zh_hans": "仲丁基喹啉",
+  "cas": "65442-31-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/butyl-quinoline-secondary"
+ },
+ {
+  "name": "Butyric acid",
+  "zh_hant": "丁酸",
+  "zh_hans": "丁酸",
+  "cas": "107-92-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/butyric-acid"
+ },
+ {
+  "name": "Cade essential oil (rectified)",
+  "zh_hant": "精餾刺柏焦油",
+  "zh_hans": "精馏杜松木焦油",
+  "cas": "8013-10-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cade-essential-oil-rectified"
+ },
+ {
+  "name": "Calone",
+  "zh_hant": "西瓜酮",
+  "zh_hans": "西瓜酮",
+  "cas": "28940-11-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/calone"
+ },
+ {
+  "name": "Calypsone",
+  "zh_hant": "6-甲氧基-2,6-二甲基辛醛",
+  "zh_hans": "6-甲氧基-2,6-二甲基辛醛",
+  "cas": "929253-05-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/calypsone"
+ },
+ {
+  "name": "Camphene",
+  "zh_hant": "莰烯",
+  "zh_hans": "莰烯",
+  "cas": "79-92-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/camphene"
+ },
+ {
+  "name": "Camphor",
+  "zh_hant": "樟腦",
+  "zh_hans": "樟脑",
+  "cas": "76-22-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/camphor"
+ },
+ {
+  "name": "Canthoxal",
+  "zh_hant": "康辛醛",
+  "zh_hans": "康辛醛",
+  "cas": "5462-06-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/canthoxal"
+ },
+ {
+  "name": "Caproic acid",
+  "zh_hant": "己酸",
+  "zh_hans": "己酸",
+  "cas": "142-62-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/caproic-acid"
+ },
+ {
+  "name": "Caraway seed essential oil",
+  "zh_hant": "藏茴香籽油",
+  "zh_hans": "葛缕籽油",
+  "cas": "8000-42-8",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/caraway-seed-essential-oil"
+ },
+ {
+  "name": "Carbitol",
+  "zh_hant": "卡必醇",
+  "zh_hans": "卡必醇",
+  "cas": "111-90-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/carbitol"
+ },
+ {
+  "name": "Cardamom essential oil",
+  "zh_hant": "小豆蔻精油",
+  "zh_hans": "小豆蔻精油",
+  "cas": "8000-66-6",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cardamom-essential-oil"
+ },
+ {
+  "name": "Carrot seed essential oil",
+  "zh_hant": "胡蘿蔔籽油",
+  "zh_hans": "胡萝卜籽油",
+  "cas": "8015-88-1",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/carrot-seed-essential-oil"
+ },
+ {
+  "name": "Carvacrol",
+  "zh_hant": "香芹酚",
+  "zh_hans": "香芹酚",
+  "cas": "499-75-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/carvacrol"
+ },
+ {
+  "name": "Caryophyllene alcohol acetate",
+  "zh_hant": "乙酸石竹烯醇酯",
+  "zh_hans": "乙酸石竹烯醇酯",
+  "cas": "57082-24-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/caryophyllene-alcohol-acetate"
+ },
+ {
+  "name": "Caryophyllene oxide",
+  "zh_hant": "氧化石竹烯",
+  "zh_hans": "氧化石竹烯",
+  "cas": "1139-30-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/caryophyllene-oxide"
+ },
+ {
+  "name": "Cascalone",
+  "zh_hant": "卡斯卡酮",
+  "zh_hans": "卡斯卡酮",
+  "cas": "950919-28-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cascalone"
+ },
+ {
+  "name": "Cashmeran",
+  "zh_hant": "開司米酮",
+  "zh_hans": "开司米酮",
+  "cas": "33704-61-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cashmeran"
+ },
+ {
+  "name": "Cassia essential oil",
+  "zh_hant": "中國肉桂油",
+  "zh_hans": "中国肉桂油",
+  "cas": "8007-80-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cassia-essential-oil"
+ },
+ {
+  "name": "Cassie absolute",
+  "zh_hant": "金合歡原精",
+  "zh_hans": "金合欢净油",
+  "cas": "8023-82-3",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/cassie-absolute"
+ },
+ {
+  "name": "Cassiffix",
+  "zh_hant": "加侖子醇",
+  "zh_hans": "加仑子醇",
+  "cas": "426218-78-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cassiffix"
+ },
+ {
+  "name": "Cedar leaf essential oil",
+  "zh_hant": "香柏葉油",
+  "zh_hans": "柏木叶油",
+  "cas": "8007-20-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cedar-leaf-essential-oil"
+ },
+ {
+  "name": "Cedarwood essential oil (Atlas)",
+  "zh_hant": "大西洋雪松油",
+  "zh_hans": "大西洋雪松油",
+  "cas": "8023-85-6",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cedarwood-essential-oil-atlas"
+ },
+ {
+  "name": "Cedarwood essential oil (Texas)",
+  "zh_hant": "德州雪松油",
+  "zh_hans": "得克萨斯柏木油",
+  "cas": "68990-83-0",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cedarwood-essential-oil-texas"
+ },
+ {
+  "name": "Cedarwood essential oil (Virginia)",
+  "zh_hant": "維吉尼亞雪松油",
+  "zh_hans": "弗吉尼亚雪松油",
+  "cas": "8000-27-9",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cedarwood-essential-oil-virginia"
+ },
+ {
+  "name": "Cedramber",
+  "zh_hant": "甲基柏木醚",
+  "zh_hans": "甲基柏木醚",
+  "cas": "67874-81-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cedramber"
+ },
+ {
+  "name": "Cedrene",
+  "zh_hant": "雪松烯",
+  "zh_hans": "雪松烯",
+  "cas": "11028-42-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cedrene"
+ },
+ {
+  "name": "Cedrenol",
+  "zh_hant": "柏木烯醇",
+  "zh_hans": "柏木烯醇",
+  "cas": "28231-03-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cedrenol"
+ },
+ {
+  "name": "Cedrenyl acetate",
+  "zh_hant": "乙酸柏木烯酯",
+  "zh_hans": "乙酸柏木烯酯",
+  "cas": "1405-92-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cedrenyl-acetate"
+ },
+ {
+  "name": "Cedrol",
+  "zh_hant": "柏木腦",
+  "zh_hans": "柏木脑",
+  "cas": "77-53-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cedrol"
+ },
+ {
+  "name": "Cedroxyde",
+  "zh_hant": "雪松環氧化物",
+  "zh_hans": "雪松环氧化物",
+  "cas": "13786-79-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cedroxyde"
+ },
+ {
+  "name": "Cedryl acetate",
+  "zh_hant": "乙酸柏木酯",
+  "zh_hans": "乙酸柏木酯",
+  "cas": "77-54-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cedryl-acetate"
+ },
+ {
+  "name": "Celery seed essential oil",
+  "zh_hant": "芹菜籽油",
+  "zh_hans": "芹菜籽油",
+  "cas": "8015-90-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/celery-seed-essential-oil"
+ },
+ {
+  "name": "Celestolide",
+  "zh_hant": "薩利麝香",
+  "zh_hans": "萨利麝香",
+  "cas": "13171-00-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/celestolide"
+ },
+ {
+  "name": "Cervolide",
+  "zh_hant": "12-氧雜十六內酯",
+  "zh_hans": "12-氧杂十六内酯",
+  "cas": "6707-60-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cervolide"
+ },
+ {
+  "name": "Cetalox",
+  "zh_hant": "龍涎醚DL",
+  "zh_hans": "龙涎醚DL",
+  "cas": "3738-00-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cetalox"
+ },
+ {
+  "name": "Champaca absolute",
+  "zh_hant": "黃玉蘭原精",
+  "zh_hans": "黄兰花净油",
+  "cas": "8006-76-6",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/champaca-absolute"
+ },
+ {
+  "name": "Cinnamaldehyde",
+  "zh_hant": "肉桂醛",
+  "zh_hans": "肉桂醛",
+  "cas": "104-55-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cinnamaldehyde"
+ },
+ {
+  "name": "Cinnamic acid",
+  "zh_hant": "肉桂酸",
+  "zh_hans": "肉桂酸",
+  "cas": "621-82-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cinnamic-acid"
+ },
+ {
+  "name": "Cinnamic alcohol",
+  "zh_hant": "肉桂醇",
+  "zh_hans": "肉桂醇",
+  "cas": "104-54-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cinnamic-alcohol"
+ },
+ {
+  "name": "Cinnamon bark essential oil",
+  "zh_hant": "肉桂皮油",
+  "zh_hans": "斯里兰卡肉桂皮油",
+  "cas": "8015-91-6",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cinnamon-bark-essential-oil"
+ },
+ {
+  "name": "Cinnamon leaf essential oil",
+  "zh_hant": "肉桂葉油",
+  "zh_hans": "斯里兰卡肉桂叶油",
+  "cas": "8015-91-6",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cinnamon-leaf-essential-oil"
+ },
+ {
+  "name": "Cinnamyl acetate",
+  "zh_hant": "乙酸肉桂酯",
+  "zh_hans": "乙酸肉桂酯",
+  "cas": "103-54-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cinnamyl-acetate"
+ },
+ {
+  "name": "Cinnamyl butyrate",
+  "zh_hant": "丁酸肉桂酯",
+  "zh_hans": "丁酸肉桂酯",
+  "cas": "103-61-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cinnamyl-butyrate"
+ },
+ {
+  "name": "cis-2-Hexenal",
+  "zh_hant": "順-2-己烯醛",
+  "zh_hans": "顺-2-己烯醛",
+  "cas": "16635-54-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-2-hexenal"
+ },
+ {
+  "name": "cis-3-Hexenol",
+  "zh_hant": "葉醇",
+  "zh_hans": "叶醇",
+  "cas": "928-96-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-3-hexenol"
+ },
+ {
+  "name": "cis-3-Hexenyl 2-methylbutyrate",
+  "zh_hant": "2-甲基丁酸順-3-己烯酯",
+  "zh_hans": "2-甲基丁酸顺-3-己烯酯",
+  "cas": "53398-85-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-3-hexenyl-2-methylbutyrate"
+ },
+ {
+  "name": "cis-3-Hexenyl acetate",
+  "zh_hant": "乙酸葉醇酯",
+  "zh_hans": "乙酸叶醇酯",
+  "cas": "3681-71-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-3-hexenyl-acetate"
+ },
+ {
+  "name": "cis-3-Hexenyl benzoate",
+  "zh_hant": "苯甲酸葉醇酯",
+  "zh_hans": "苯甲酸叶醇酯",
+  "cas": "25152-85-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-3-hexenyl-benzoate"
+ },
+ {
+  "name": "cis-3-Hexenyl butyrate",
+  "zh_hant": "丁酸順式-3-己烯酯",
+  "zh_hans": "丁酸顺式-3-己烯酯",
+  "cas": "16491-36-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-3-hexenyl-butyrate"
+ },
+ {
+  "name": "cis-3-Hexenyl cis-3-hexenoate",
+  "zh_hant": "順-3-己烯酸順-3-己烯酯",
+  "zh_hans": "顺-3-己烯酸顺-3-己烯酯",
+  "cas": "61444-38-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-3-hexenyl-cis-3-hexenoate"
+ },
+ {
+  "name": "cis-3-Hexenyl hexanoate",
+  "zh_hant": "己酸順-3-己烯酯",
+  "zh_hans": "己酸顺-3-己烯酯",
+  "cas": "31501-11-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-3-hexenyl-hexanoate"
+ },
+ {
+  "name": "cis-3-Hexenyl isobutyrate",
+  "zh_hant": "異丁酸葉醇酯",
+  "zh_hans": "异丁酸叶醇酯",
+  "cas": "41519-23-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-3-hexenyl-isobutyrate"
+ },
+ {
+  "name": "cis-3-Hexenyl salicylate",
+  "zh_hant": "水楊酸葉醇酯",
+  "zh_hans": "水杨酸叶醇酯",
+  "cas": "65405-77-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-3-hexenyl-salicylate"
+ },
+ {
+  "name": "cis-3-Hexenyl tiglate",
+  "zh_hant": "惕各酸順-3-己烯酯",
+  "zh_hans": "惕各酸顺-3-己烯酯",
+  "cas": "67883-79-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-3-hexenyl-tiglate"
+ },
+ {
+  "name": "cis-4-Decenal",
+  "zh_hant": "順-4-癸烯醛",
+  "zh_hans": "顺-4-癸烯醛",
+  "cas": "21662-09-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-4-decenal"
+ },
+ {
+  "name": "Cis-6-Nonenal",
+  "zh_hant": "順式-6-壬烯醛",
+  "zh_hans": "顺式-6-壬烯醛",
+  "cas": "2277-19-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-6-nonenal"
+ },
+ {
+  "name": "cis-6-Nonenol",
+  "zh_hant": "順-6-壬烯-1-醇",
+  "zh_hans": "顺-6-壬烯-1-醇",
+  "cas": "35854-86-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-6-nonenol"
+ },
+ {
+  "name": "cis-Jasmone",
+  "zh_hant": "順式茉莉酮",
+  "zh_hans": "顺式茉莉酮",
+  "cas": "488-10-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cis-jasmone"
+ },
+ {
+  "name": "Cistus absolute",
+  "zh_hant": "岩玫瑰原精",
+  "zh_hans": "岩蔷薇净油",
+  "cas": "8016-26-0",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/cistus-absolute"
+ },
+ {
+  "name": "Cistus essential oil",
+  "zh_hant": "岩玫瑰油",
+  "zh_hans": "岩蔷薇油",
+  "cas": "8016-26-0",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cistus-essential-oil"
+ },
+ {
+  "name": "Citral",
+  "zh_hant": "檸檬醛",
+  "zh_hans": "柠檬醛",
+  "cas": "5392-40-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/citral"
+ },
+ {
+  "name": "Citral diethyl acetal",
+  "zh_hant": "檸檬醛二乙縮醛",
+  "zh_hans": "柠檬醛二乙缩醛",
+  "cas": "7492-66-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/citral-diethyl-acetal"
+ },
+ {
+  "name": "Citronella essential oil (Ceylon)",
+  "zh_hant": "錫蘭香茅油",
+  "zh_hans": "斯里兰卡香茅油",
+  "cas": "8000-29-1",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/citronella-essential-oil-ceylon"
+ },
+ {
+  "name": "Citronellal",
+  "zh_hant": "香茅醛",
+  "zh_hans": "香茅醛",
+  "cas": "106-23-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/citronellal"
+ },
+ {
+  "name": "Citronellol",
+  "zh_hant": "香茅醇",
+  "zh_hans": "香茅醇",
+  "cas": "106-22-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/citronellol"
+ },
+ {
+  "name": "Citronelloxyacetaldehyde",
+  "zh_hant": "香茅基氧基乙醛",
+  "zh_hans": "香茅基氧基乙醛",
+  "cas": "7492-67-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/citronelloxyacetaldehyde"
+ },
+ {
+  "name": "Citronellyl acetate",
+  "zh_hant": "乙酸香茅酯",
+  "zh_hans": "乙酸香茅酯",
+  "cas": "150-84-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/citronellyl-acetate"
+ },
+ {
+  "name": "Citronellyl formate",
+  "zh_hant": "甲酸香茅酯",
+  "zh_hans": "甲酸香茅酯",
+  "cas": "105-85-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/citronellyl-formate"
+ },
+ {
+  "name": "Citronellyl nitrile",
+  "zh_hant": "香茅腈",
+  "zh_hans": "香茅腈",
+  "cas": "51566-62-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/citronellyl-nitrile"
+ },
+ {
+  "name": "Citronellyl propionate",
+  "zh_hant": "丙酸香茅酯",
+  "zh_hans": "丙酸香茅酯",
+  "cas": "141-14-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/citronellyl-propionate"
+ },
+ {
+  "name": "Citronitrile",
+  "zh_hant": "檸檬腈",
+  "zh_hans": "柠檬腈",
+  "cas": "93893-89-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/citronitrile"
+ },
+ {
+  "name": "Civet absolute",
+  "zh_hant": "靈貓香原精",
+  "zh_hans": "灵猫净油",
+  "cas": "68916-26-7",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/civet-absolute"
+ },
+ {
+  "name": "Civetone",
+  "zh_hant": "靈貓酮",
+  "zh_hans": "灵猫酮",
+  "cas": "542-46-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/civetone"
+ },
+ {
+  "name": "Claritone",
+  "zh_hant": "2,4,4,7-四甲基-6-辛烯-3-酮",
+  "zh_hans": "2,4,4,7-四甲基-6-辛烯-3-酮",
+  "cas": "74338-72-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/claritone"
+ },
+ {
+  "name": "Clary sage essential oil",
+  "zh_hant": "快樂鼠尾草油",
+  "zh_hans": "香紫苏油",
+  "cas": "8016-63-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/clary-sage-essential-oil"
+ },
+ {
+  "name": "Clearwood",
+  "zh_hant": "千龍木",
+  "zh_hans": "千龙木",
+  "cas": "1450625-49-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/clearwood"
+ },
+ {
+  "name": "Clonal",
+  "zh_hant": "十二腈",
+  "zh_hans": "十二腈",
+  "cas": "2437-25-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/clonal"
+ },
+ {
+  "name": "Clove bud essential oil",
+  "zh_hant": "丁香花苞油",
+  "zh_hans": "丁香花蕾油",
+  "cas": "8000-34-8",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/clove-bud-essential-oil"
+ },
+ {
+  "name": "Clove leaf essential oil",
+  "zh_hant": "丁香葉油",
+  "zh_hans": "丁香叶油",
+  "cas": "8000-34-8",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/clove-leaf-essential-oil"
+ },
+ {
+  "name": "Copaiba balsam essential oil",
+  "zh_hant": "古巴香脂油",
+  "zh_hans": "古巴香脂油",
+  "cas": "8013-97-6",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/copaiba-balsam-essential-oil"
+ },
+ {
+  "name": "Coranol",
+  "zh_hant": "花冠醇",
+  "zh_hans": "花冠醇",
+  "cas": "83926-73-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/coranol"
+ },
+ {
+  "name": "Coriander seed essential oil",
+  "zh_hant": "芫荽籽油",
+  "zh_hans": "芫荽籽油",
+  "cas": "8008-52-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/coriander-seed-essential-oil"
+ },
+ {
+  "name": "Cosmone",
+  "zh_hant": "天籟麝香",
+  "zh_hans": "天籁麝香",
+  "cas": "259854-70-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cosmone"
+ },
+ {
+  "name": "Coumarin",
+  "zh_hant": "香豆素",
+  "zh_hans": "香豆素",
+  "cas": "91-64-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/coumarin"
+ },
+ {
+  "name": "Creosol",
+  "zh_hant": "4-甲基癒創木酚",
+  "zh_hans": "4-甲基愈创木酚",
+  "cas": "93-51-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/creosol"
+ },
+ {
+  "name": "Cumin nitrile",
+  "zh_hant": "枯茗腈",
+  "zh_hans": "枯茗腈",
+  "cas": "13816-33-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cumin-nitrile"
+ },
+ {
+  "name": "Cumin seed essential oil",
+  "zh_hant": "孜然油",
+  "zh_hans": "枯茗籽油",
+  "cas": "8014-13-9",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cumin-seed-essential-oil"
+ },
+ {
+  "name": "Cuminic aldehyde",
+  "zh_hant": "枯茗醛",
+  "zh_hans": "枯茗醛",
+  "cas": "122-03-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cuminic-aldehyde"
+ },
+ {
+  "name": "Cyclamen aldehyde",
+  "zh_hant": "兔耳草醛",
+  "zh_hans": "兔耳草醛",
+  "cas": "103-95-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cyclamen-aldehyde"
+ },
+ {
+  "name": "Cyclemax",
+  "zh_hant": "3-(4-異丙基苯基)丙醛",
+  "zh_hans": "3-(4-异丙基苯基)丙醛",
+  "cas": "7775-00-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cyclemax"
+ },
+ {
+  "name": "Cyclohexyl salicylate",
+  "zh_hant": "水楊酸環己酯",
+  "zh_hans": "水杨酸环己酯",
+  "cas": "25485-88-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cyclohexyl-salicylate"
+ },
+ {
+  "name": "Cyclomethylene citronellol",
+  "zh_hant": "環亞甲基香茅醇",
+  "zh_hans": "环亚甲基香茅醇",
+  "cas": "15760-18-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cyclomethylene-citronellol"
+ },
+ {
+  "name": "Cyclopentadecanone",
+  "zh_hant": "環十五酮",
+  "zh_hans": "环十五酮",
+  "cas": "502-72-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cyclopentadecanone"
+ },
+ {
+  "name": "Cyclotene",
+  "zh_hant": "甲基環戊烯醇酮",
+  "zh_hans": "甲基环戊烯醇酮",
+  "cas": "765-70-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/cyclotene"
+ },
+ {
+  "name": "Cypress essential oil",
+  "zh_hant": "絲柏油",
+  "zh_hans": "丝柏油",
+  "cas": "8013-86-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cypress-essential-oil"
+ },
+ {
+  "name": "Cypriol essential oil (nagarmotha)",
+  "zh_hant": "莎草油",
+  "zh_hans": "莎草油",
+  "cas": "68916-60-9",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/cypriol-essential-oil-nagarmotha"
+ },
+ {
+  "name": "d-Limonene",
+  "zh_hant": "D-檸檬烯",
+  "zh_hans": "D-柠檬烯",
+  "cas": "5989-27-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/d-limonene"
+ },
+ {
+  "name": "Damascenone",
+  "zh_hant": "β-突厥烯酮",
+  "zh_hans": "β-突厥烯酮",
+  "cas": "23696-85-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/damascenone"
+ },
+ {
+  "name": "Davana essential oil",
+  "zh_hant": "印蒿油",
+  "zh_hans": "印蒿油",
+  "cas": "8016-03-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/davana-essential-oil"
+ },
+ {
+  "name": "Decanal (Aldehyde C-10)",
+  "zh_hant": "癸醛",
+  "zh_hans": "癸醛",
+  "cas": "112-31-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/decanal-aldehyde-c-10"
+ },
+ {
+  "name": "Decanol",
+  "zh_hant": "癸醇",
+  "zh_hans": "癸醇",
+  "cas": "112-30-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/decanol"
+ },
+ {
+  "name": "Decyl acetate",
+  "zh_hant": "乙酸癸酯",
+  "zh_hans": "乙酸癸酯",
+  "cas": "112-17-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/decyl-acetate"
+ },
+ {
+  "name": "Deertongue absolute",
+  "zh_hant": "鹿舌草原精",
+  "zh_hans": "鹿舌草净油",
+  "cas": "68606-82-6",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/deertongue-absolute"
+ },
+ {
+  "name": "Delphol",
+  "zh_hant": "2-戊基環戊醇",
+  "zh_hans": "2-戊基环戊醇",
+  "cas": "84560-00-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/delphol"
+ },
+ {
+  "name": "Delphone",
+  "zh_hant": "2-戊基環戊酮",
+  "zh_hans": "2-戊基环戊酮",
+  "cas": "4819-67-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/delphone"
+ },
+ {
+  "name": "delta-3-Carene",
+  "zh_hant": "δ-3-蒈烯",
+  "zh_hans": "δ-3-蒈烯",
+  "cas": "13466-78-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/delta-3-carene"
+ },
+ {
+  "name": "delta-Damascone",
+  "zh_hant": "丁位突厥酮",
+  "zh_hans": "丁位突厥酮",
+  "cas": "57378-68-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/delta-damascone"
+ },
+ {
+  "name": "delta-Decalactone",
+  "zh_hant": "丁位癸內酯",
+  "zh_hans": "丁位癸内酯",
+  "cas": "705-86-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/delta-decalactone"
+ },
+ {
+  "name": "delta-Dodecalactone",
+  "zh_hant": "丁位十二內酯",
+  "zh_hans": "丁位十二内酯",
+  "cas": "713-95-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/delta-dodecalactone"
+ },
+ {
+  "name": "delta-Nonalactone",
+  "zh_hant": "δ-壬內酯",
+  "zh_hans": "δ-壬内酯",
+  "cas": "3301-94-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/delta-nonalactone"
+ },
+ {
+  "name": "delta-Undecalactone",
+  "zh_hant": "丁位十一內酯",
+  "zh_hans": "丁位十一内酯",
+  "cas": "710-04-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/delta-undecalactone"
+ },
+ {
+  "name": "Diacetyl",
+  "zh_hant": "雙乙醯",
+  "zh_hans": "双乙酰",
+  "cas": "431-03-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/diacetyl"
+ },
+ {
+  "name": "Dibutyl sulfide",
+  "zh_hant": "二丁基硫醚",
+  "zh_hans": "二丁基硫醚",
+  "cas": "544-40-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dibutyl-sulfide"
+ },
+ {
+  "name": "Diethyl malonate",
+  "zh_hant": "丙二酸二乙酯",
+  "zh_hans": "丙二酸二乙酯",
+  "cas": "105-53-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/diethyl-malonate"
+ },
+ {
+  "name": "Diethyl phthalate",
+  "zh_hant": "鄰苯二甲酸二乙酯",
+  "zh_hans": "邻苯二甲酸二乙酯",
+  "cas": "84-66-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/diethyl-phthalate"
+ },
+ {
+  "name": "Dihydro-beta-ionone",
+  "zh_hant": "二氫-β-紫羅蘭酮",
+  "zh_hans": "二氢-β-紫罗兰酮",
+  "cas": "17283-81-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dihydro-beta-ionone"
+ },
+ {
+  "name": "Dihydrocoumarin",
+  "zh_hant": "二氫香豆素",
+  "zh_hans": "二氢香豆素",
+  "cas": "119-84-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dihydrocoumarin"
+ },
+ {
+  "name": "Dihydroestragole",
+  "zh_hant": "二氫大茴香腦",
+  "zh_hans": "二氢大茴香脑",
+  "cas": "104-45-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dihydroestragole"
+ },
+ {
+  "name": "Dihydroeugenol",
+  "zh_hant": "二氫丁香酚",
+  "zh_hans": "二氢丁香酚",
+  "cas": "2785-87-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dihydroeugenol"
+ },
+ {
+  "name": "Dihydrofarnesol",
+  "zh_hant": "二氫法尼醇",
+  "zh_hans": "二氢法尼醇",
+  "cas": "37519-97-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dihydrofarnesol"
+ },
+ {
+  "name": "Dihydrolinalool",
+  "zh_hant": "二氫芳樟醇",
+  "zh_hans": "二氢芳樟醇",
+  "cas": "18479-51-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dihydrolinalool"
+ },
+ {
+  "name": "Dihydromyrcenol",
+  "zh_hant": "二氫月桂烯醇",
+  "zh_hans": "二氢月桂烯醇",
+  "cas": "18479-58-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dihydromyrcenol"
+ },
+ {
+  "name": "Dihydroterpinyl acetate",
+  "zh_hant": "二氫乙酸萜品酯",
+  "zh_hans": "二氢乙酸松油酯",
+  "cas": "58985-18-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dihydroterpinyl-acetate"
+ },
+ {
+  "name": "Dimethyl anthranilate",
+  "zh_hant": "N-甲基鄰胺基苯甲酸甲酯",
+  "zh_hans": "N-甲基邻氨基苯甲酸甲酯",
+  "cas": "85-91-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dimethyl-anthranilate"
+ },
+ {
+  "name": "Dimethyl benzyl carbinol",
+  "zh_hant": "二甲基苄基甲醇",
+  "zh_hans": "二甲基苄基原醇",
+  "cas": "100-86-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dimethyl-benzyl-carbinol"
+ },
+ {
+  "name": "Dimethyl Benzyl Carbinyl Acetate",
+  "zh_hant": "乙酸二甲基苄基原酯",
+  "zh_hans": "乙酸二甲基苄基原酯",
+  "cas": "151-05-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dimethyl-benzyl-carbinyl-acetate"
+ },
+ {
+  "name": "Dimethyl benzyl carbinyl butyrate",
+  "zh_hant": "丁酸二甲基苄基原酯",
+  "zh_hans": "丁酸二甲基苄基原酯",
+  "cas": "10094-34-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dimethyl-benzyl-carbinyl-butyrate"
+ },
+ {
+  "name": "Dimethyl hydroquinone",
+  "zh_hant": "對苯二甲醚",
+  "zh_hans": "对苯二甲醚",
+  "cas": "150-78-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dimethyl-hydroquinone"
+ },
+ {
+  "name": "Dimethyl octenone",
+  "zh_hant": "二甲基辛烯酮",
+  "zh_hans": "二甲基辛烯酮",
+  "cas": "2550-11-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dimethyl-octenone"
+ },
+ {
+  "name": "Dimethyl phenylethyl carbinol",
+  "zh_hant": "二甲基苯乙基原醇",
+  "zh_hans": "二甲基苯乙基原醇",
+  "cas": "103-05-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dimethyl-phenylethyl-carbinol"
+ },
+ {
+  "name": "Dimethyl sulfide",
+  "zh_hant": "二甲硫醚",
+  "zh_hans": "二甲硫醚",
+  "cas": "75-18-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dimethyl-sulfide"
+ },
+ {
+  "name": "Dimetol",
+  "zh_hant": "二甲基庚醇",
+  "zh_hans": "二甲基庚醇",
+  "cas": "13254-34-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dimetol"
+ },
+ {
+  "name": "Diphenyl Oxide",
+  "zh_hant": "二苯醚",
+  "zh_hans": "二苯醚",
+  "cas": "101-84-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/diphenyl-oxide"
+ },
+ {
+  "name": "Dipropyl disulfide",
+  "zh_hant": "二丙基二硫醚",
+  "zh_hans": "二丙基二硫醚",
+  "cas": "629-19-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dipropyl-disulfide"
+ },
+ {
+  "name": "Dipropylene glycol (DPG)",
+  "zh_hant": "二丙二醇",
+  "zh_hans": "二丙二醇",
+  "cas": "25265-71-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dipropylene-glycol-dpg"
+ },
+ {
+  "name": "Doremox",
+  "zh_hant": "4-甲基-2-苯基四氫-2H-吡喃",
+  "zh_hans": "4-甲基-2-苯基四氢-2H-吡喃",
+  "cas": "149713-23-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/doremox"
+ },
+ {
+  "name": "Dupical",
+  "zh_hant": "4-(八氫-4,7-甲橋-5H-茚-5-亞基)丁醛",
+  "zh_hans": "4-(八氢-4,7-甲桥-5H-茚-5-亚基)丁醛",
+  "cas": "30168-23-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dupical"
+ },
+ {
+  "name": "Dynascone",
+  "zh_hant": "王朝酮",
+  "zh_hans": "王朝酮",
+  "cas": "56973-85-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/dynascone"
+ },
+ {
+  "name": "Ebanol",
+  "zh_hant": "黑檀醇",
+  "zh_hans": "黑檀醇",
+  "cas": "67801-20-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ebanol"
+ },
+ {
+  "name": "Edenolide",
+  "zh_hant": "伊甸麝香",
+  "zh_hans": "伊甸麝香",
+  "cas": "478695-70-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/edenolide"
+ },
+ {
+  "name": "Elemi essential oil",
+  "zh_hant": "欖香脂油",
+  "zh_hans": "榄香油",
+  "cas": "8023-89-0",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/elemi-essential-oil"
+ },
+ {
+  "name": "Elemol",
+  "zh_hant": "欖香醇",
+  "zh_hans": "榄香醇",
+  "cas": "639-99-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/elemol"
+ },
+ {
+  "name": "Elintaal",
+  "zh_hant": "芳樟醇乙基縮醛",
+  "zh_hans": "芳樟醇乙基缩醛",
+  "cas": "40910-49-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/elintaal"
+ },
+ {
+  "name": "Ethyl 2,4-decadienoate",
+  "zh_hant": "2,4-癸二烯酸乙酯",
+  "zh_hans": "2,4-癸二烯酸乙酯",
+  "cas": "3025-30-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-2-4-decadienoate"
+ },
+ {
+  "name": "Ethyl 2-methylbutyrate",
+  "zh_hant": "2-甲基丁酸乙酯",
+  "zh_hans": "2-甲基丁酸乙酯",
+  "cas": "7452-79-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-2-methylbutyrate"
+ },
+ {
+  "name": "Ethyl acetate",
+  "zh_hant": "乙酸乙酯",
+  "zh_hans": "乙酸乙酯",
+  "cas": "141-78-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-acetate"
+ },
+ {
+  "name": "Ethyl acetoacetate",
+  "zh_hant": "乙醯乙酸乙酯",
+  "zh_hans": "乙酰乙酸乙酯",
+  "cas": "141-97-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-acetoacetate"
+ },
+ {
+  "name": "Ethyl Amyl Ketone",
+  "zh_hant": "3-辛酮",
+  "zh_hans": "3-辛酮",
+  "cas": "106-68-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-amyl-ketone"
+ },
+ {
+  "name": "Ethyl anthranilate",
+  "zh_hant": "鄰胺基苯甲酸乙酯",
+  "zh_hans": "邻氨基苯甲酸乙酯",
+  "cas": "87-25-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-anthranilate"
+ },
+ {
+  "name": "Ethyl benzoate",
+  "zh_hant": "苯甲酸乙酯",
+  "zh_hans": "苯甲酸乙酯",
+  "cas": "93-89-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-benzoate"
+ },
+ {
+  "name": "Ethyl butyrate",
+  "zh_hant": "丁酸乙酯",
+  "zh_hans": "丁酸乙酯",
+  "cas": "105-54-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-butyrate"
+ },
+ {
+  "name": "Ethyl cinnamate",
+  "zh_hant": "肉桂酸乙酯",
+  "zh_hans": "肉桂酸乙酯",
+  "cas": "103-36-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-cinnamate"
+ },
+ {
+  "name": "Ethyl decanoate",
+  "zh_hant": "癸酸乙酯",
+  "zh_hans": "癸酸乙酯",
+  "cas": "110-38-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-decanoate"
+ },
+ {
+  "name": "Ethyl formate",
+  "zh_hant": "甲酸乙酯",
+  "zh_hans": "甲酸乙酯",
+  "cas": "109-94-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-formate"
+ },
+ {
+  "name": "Ethyl heptanoate",
+  "zh_hant": "庚酸乙酯",
+  "zh_hans": "庚酸乙酯",
+  "cas": "106-30-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-heptanoate"
+ },
+ {
+  "name": "Ethyl hexanoate",
+  "zh_hant": "己酸乙酯",
+  "zh_hans": "己酸乙酯",
+  "cas": "123-66-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-hexanoate"
+ },
+ {
+  "name": "Ethyl isobutyrate",
+  "zh_hant": "異丁酸乙酯",
+  "zh_hans": "异丁酸乙酯",
+  "cas": "97-62-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-isobutyrate"
+ },
+ {
+  "name": "Ethyl isovalerate",
+  "zh_hant": "異戊酸乙酯",
+  "zh_hans": "异戊酸乙酯",
+  "cas": "108-64-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-isovalerate"
+ },
+ {
+  "name": "Ethyl lactate",
+  "zh_hant": "乳酸乙酯",
+  "zh_hans": "乳酸乙酯",
+  "cas": "97-64-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-lactate"
+ },
+ {
+  "name": "Ethyl laurate",
+  "zh_hant": "月桂酸乙酯",
+  "zh_hans": "月桂酸乙酯",
+  "cas": "106-33-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-laurate"
+ },
+ {
+  "name": "Ethyl linalool",
+  "zh_hant": "乙基芳樟醇",
+  "zh_hans": "乙基芳樟醇",
+  "cas": "10339-55-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-linalool"
+ },
+ {
+  "name": "Ethyl linalyl acetate",
+  "zh_hant": "乙酸乙基芳樟酯",
+  "zh_hans": "乙酸乙基芳樟酯",
+  "cas": "61931-80-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-linalyl-acetate"
+ },
+ {
+  "name": "Ethyl maltol",
+  "zh_hant": "乙基麥芽酚",
+  "zh_hans": "乙基麦芽酚",
+  "cas": "4940-11-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-maltol"
+ },
+ {
+  "name": "Ethyl octanoate",
+  "zh_hant": "辛酸乙酯",
+  "zh_hans": "辛酸乙酯",
+  "cas": "106-32-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-octanoate"
+ },
+ {
+  "name": "Ethyl pelargonate",
+  "zh_hant": "壬酸乙酯",
+  "zh_hans": "壬酸乙酯",
+  "cas": "123-29-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-pelargonate"
+ },
+ {
+  "name": "Ethyl phenylacetate",
+  "zh_hant": "苯乙酸乙酯",
+  "zh_hans": "苯乙酸乙酯",
+  "cas": "101-97-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-phenylacetate"
+ },
+ {
+  "name": "Ethyl phenylglycidate",
+  "zh_hant": "3-苯基縮水甘油酸乙酯",
+  "zh_hans": "3-苯基缩水甘油酸乙酯",
+  "cas": "121-39-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-phenylglycidate"
+ },
+ {
+  "name": "Ethyl propionate",
+  "zh_hant": "丙酸乙酯",
+  "zh_hans": "丙酸乙酯",
+  "cas": "105-37-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-propionate"
+ },
+ {
+  "name": "Ethyl Safranate",
+  "zh_hant": "番紅花酸乙酯",
+  "zh_hans": "藏红花酸乙酯",
+  "cas": "35044-59-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-safranate"
+ },
+ {
+  "name": "Ethyl salicylate",
+  "zh_hant": "水楊酸乙酯",
+  "zh_hans": "水杨酸乙酯",
+  "cas": "118-61-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-salicylate"
+ },
+ {
+  "name": "Ethyl valerate",
+  "zh_hant": "戊酸乙酯",
+  "zh_hans": "戊酸乙酯",
+  "cas": "539-82-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-valerate"
+ },
+ {
+  "name": "Ethyl vanillin",
+  "zh_hant": "乙基香草醛",
+  "zh_hans": "乙基香兰素",
+  "cas": "121-32-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethyl-vanillin"
+ },
+ {
+  "name": "Ethylene brassylate",
+  "zh_hant": "麝香 T",
+  "zh_hans": "麝香 T",
+  "cas": "105-95-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ethylene-brassylate"
+ },
+ {
+  "name": "Eucalyptol",
+  "zh_hant": "桉葉素",
+  "zh_hans": "桉叶素",
+  "cas": "470-82-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/eucalyptol"
+ },
+ {
+  "name": "Eucalyptus dives essential oil",
+  "zh_hant": "薄荷尤加利油",
+  "zh_hans": "薄荷桉油",
+  "cas": "90028-48-1",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/eucalyptus-dives-essential-oil"
+ },
+ {
+  "name": "Eugenol",
+  "zh_hant": "丁香酚",
+  "zh_hans": "丁香酚",
+  "cas": "97-53-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/eugenol"
+ },
+ {
+  "name": "Eugenyl acetate",
+  "zh_hant": "乙酸丁香酚酯",
+  "zh_hans": "乙酸丁香酚酯",
+  "cas": "93-28-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/eugenyl-acetate"
+ },
+ {
+  "name": "Exaltenone",
+  "zh_hant": "環十五烯酮",
+  "zh_hans": "环十五烯酮",
+  "cas": "14595-54-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/exaltenone"
+ },
+ {
+  "name": "Exaltolide",
+  "zh_hant": "環十五內酯",
+  "zh_hans": "环十五内酯",
+  "cas": "106-02-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/exaltolide"
+ },
+ {
+  "name": "Farnesol",
+  "zh_hant": "金合歡醇",
+  "zh_hans": "金合欢醇",
+  "cas": "4602-84-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/farnesol"
+ },
+ {
+  "name": "Farnesyl acetate",
+  "zh_hant": "乙酸金合歡酯",
+  "zh_hans": "乙酸金合欢酯",
+  "cas": "29548-30-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/farnesyl-acetate"
+ },
+ {
+  "name": "Fenchol",
+  "zh_hant": "小茴香醇",
+  "zh_hans": "小茴香醇",
+  "cas": "1632-73-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/fenchol"
+ },
+ {
+  "name": "Fir needle essential oil (Canadian)",
+  "zh_hant": "香脂冷杉油",
+  "zh_hans": "香脂冷杉油",
+  "cas": "8024-15-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/fir-needle-essential-oil-canadian"
+ },
+ {
+  "name": "Fir needle essential oil (Siberian)",
+  "zh_hant": "西伯利亞冷杉精油",
+  "zh_hans": "西伯利亚冷杉精油",
+  "cas": "8021-29-2",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/fir-needle-essential-oil-siberian"
+ },
+ {
+  "name": "Firsantol",
+  "zh_hant": "芬美檀香",
+  "zh_hans": "芬美檀香",
+  "cas": "104864-90-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/firsantol"
+ },
+ {
+  "name": "Fleuramone",
+  "zh_hant": "2-庚基環戊酮",
+  "zh_hans": "2-庚基环戊酮",
+  "cas": "137-03-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/fleuramone"
+ },
+ {
+  "name": "Fleuranil",
+  "zh_hant": "4-乙基-α,α-二甲基苯丙腈",
+  "zh_hans": "4-乙基-α,α-二甲基苯丙腈",
+  "cas": "134123-93-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/fleuranil"
+ },
+ {
+  "name": "Floralozone",
+  "zh_hant": "海風醛",
+  "zh_hans": "海风醛",
+  "cas": "67634-14-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/floralozone"
+ },
+ {
+  "name": "Floramat",
+  "zh_hant": "2-第三丁基環己基碳酸乙酯",
+  "zh_hans": "2-叔丁基环己基碳酸乙酯",
+  "cas": "67801-64-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/floramat"
+ },
+ {
+  "name": "Florantone T",
+  "zh_hant": "6-乙醯基-1,2,3,4-四氫萘",
+  "zh_hans": "6-乙酰基-1,2,3,4-四氢萘",
+  "cas": "774-55-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/florantone-t"
+ },
+ {
+  "name": "Florhydral",
+  "zh_hant": "異丙苯基丁醛",
+  "zh_hans": "异丙苯基丁醛",
+  "cas": "125109-85-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/florhydral"
+ },
+ {
+  "name": "Florol",
+  "zh_hant": "鈴蘭吡喃",
+  "zh_hans": "铃兰吡喃",
+  "cas": "63500-71-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/florol"
+ },
+ {
+  "name": "Floropal",
+  "zh_hant": "梔子縮醛",
+  "zh_hans": "栀子缩醛",
+  "cas": "5182-36-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/floropal"
+ },
+ {
+  "name": "Flouve absolute",
+  "zh_hant": "黃花茅原精",
+  "zh_hans": "黄花茅净油",
+  "cas": "68916-09-6",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/flouve-absolute"
+ },
+ {
+  "name": "Folione",
+  "zh_hant": "庚炔羧酸甲酯",
+  "zh_hans": "庚炔羧酸甲酯",
+  "cas": "111-12-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/folione"
+ },
+ {
+  "name": "Freskomenthe",
+  "zh_hant": "鮮薄荷酮",
+  "zh_hans": "鲜薄荷酮",
+  "cas": "14765-30-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/freskomenthe"
+ },
+ {
+  "name": "Fructalate",
+  "zh_hant": "1,4-環己烷二甲酸二乙酯",
+  "zh_hans": "1,4-环己烷二甲酸二乙酯",
+  "cas": "72903-27-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/fructalate"
+ },
+ {
+  "name": "Fructone",
+  "zh_hant": "蘋果酯",
+  "zh_hans": "苹果酯",
+  "cas": "6413-10-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/fructone"
+ },
+ {
+  "name": "Frutonile",
+  "zh_hant": "2-甲基癸腈",
+  "zh_hans": "2-甲基癸腈",
+  "cas": "69300-15-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/frutonile"
+ },
+ {
+  "name": "Furaneol",
+  "zh_hant": "呋喃酮",
+  "zh_hans": "呋喃酮",
+  "cas": "3658-77-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/furaneol"
+ },
+ {
+  "name": "Furfuryl alcohol",
+  "zh_hant": "糠醇",
+  "zh_hans": "糠醇",
+  "cas": "98-00-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/furfuryl-alcohol"
+ },
+ {
+  "name": "Galaxolide",
+  "zh_hant": "佳樂麝香",
+  "zh_hans": "佳乐麝香",
+  "cas": "1222-05-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/galaxolide"
+ },
+ {
+  "name": "Galbanum essential oil",
+  "zh_hant": "白松香油",
+  "zh_hans": "格蓬油",
+  "cas": "8023-91-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/galbanum-essential-oil"
+ },
+ {
+  "name": "Galbanum resinoid",
+  "zh_hant": "白松香樹脂",
+  "zh_hans": "格蓬香树脂",
+  "cas": "9000-24-2",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/galbanum-resinoid"
+ },
+ {
+  "name": "gamma-Bisabolene",
+  "zh_hant": "γ-紅沒藥烯",
+  "zh_hans": "γ-红没药烯",
+  "cas": "495-62-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/gamma-bisabolene"
+ },
+ {
+  "name": "gamma-Decalactone",
+  "zh_hant": "丙位癸內酯",
+  "zh_hans": "丙位癸内酯",
+  "cas": "706-14-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/gamma-decalactone"
+ },
+ {
+  "name": "gamma-Dodecalactone",
+  "zh_hant": "丙位十二內酯",
+  "zh_hans": "丙位十二内酯",
+  "cas": "2305-05-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/gamma-dodecalactone"
+ },
+ {
+  "name": "gamma-Hexalactone",
+  "zh_hant": "丙位己內酯",
+  "zh_hans": "丙位己内酯",
+  "cas": "695-06-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/gamma-hexalactone"
+ },
+ {
+  "name": "gamma-Irone",
+  "zh_hant": "γ-鳶尾酮",
+  "zh_hans": "γ-鸢尾酮",
+  "cas": "79-68-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/gamma-irone"
+ },
+ {
+  "name": "gamma-Nonalactone",
+  "zh_hant": "椰子醛",
+  "zh_hans": "椰子醛",
+  "cas": "104-61-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/gamma-nonalactone"
+ },
+ {
+  "name": "gamma-Terpinene",
+  "zh_hant": "γ-萜品烯",
+  "zh_hans": "γ-松油烯",
+  "cas": "99-85-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/gamma-terpinene"
+ },
+ {
+  "name": "gamma-Undecalactone (Aldehyde C-14)",
+  "zh_hant": "桃醛",
+  "zh_hans": "桃醛",
+  "cas": "104-67-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/gamma-undecalactone-aldehyde-c-14"
+ },
+ {
+  "name": "gamma-Valerolactone",
+  "zh_hant": "γ-戊內酯",
+  "zh_hans": "γ-戊内酯",
+  "cas": "108-29-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/gamma-valerolactone"
+ },
+ {
+  "name": "Georgywood",
+  "zh_hant": "喬治木",
+  "zh_hans": "乔治木",
+  "cas": "185429-83-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/georgywood"
+ },
+ {
+  "name": "Geosmin",
+  "zh_hant": "土臭素",
+  "zh_hans": "土臭素",
+  "cas": "19700-21-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/geosmin"
+ },
+ {
+  "name": "Geraniol",
+  "zh_hant": "香葉醇",
+  "zh_hans": "香叶醇",
+  "cas": "106-24-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/geraniol"
+ },
+ {
+  "name": "Geranium essential oil",
+  "zh_hant": "天竺葵油",
+  "zh_hans": "香叶油",
+  "cas": "8000-46-2",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/geranium-essential-oil"
+ },
+ {
+  "name": "Geranodyle",
+  "zh_hant": "對薄荷烷-3,8-二醇",
+  "zh_hans": "对薄荷烷-3,8-二醇",
+  "cas": "42822-86-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/geranodyle"
+ },
+ {
+  "name": "Geranyl acetate",
+  "zh_hant": "乙酸香葉酯",
+  "zh_hans": "乙酸香叶酯",
+  "cas": "105-87-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/geranyl-acetate"
+ },
+ {
+  "name": "Geranyl formate",
+  "zh_hant": "甲酸香葉酯",
+  "zh_hans": "甲酸香叶酯",
+  "cas": "105-86-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/geranyl-formate"
+ },
+ {
+  "name": "Geranyl isobutyrate",
+  "zh_hant": "異丁酸香葉酯",
+  "zh_hans": "异丁酸香叶酯",
+  "cas": "2345-26-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/geranyl-isobutyrate"
+ },
+ {
+  "name": "Geranyl nitrile",
+  "zh_hant": "香葉腈",
+  "zh_hans": "香叶腈",
+  "cas": "5146-66-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/geranyl-nitrile"
+ },
+ {
+  "name": "Geranyl phenylacetate",
+  "zh_hant": "苯乙酸香葉酯",
+  "zh_hans": "苯乙酸香叶酯",
+  "cas": "102-22-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/geranyl-phenylacetate"
+ },
+ {
+  "name": "Geranyl tiglate",
+  "zh_hant": "惕各酸香葉酯",
+  "zh_hans": "惕各酸香叶酯",
+  "cas": "7785-33-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/geranyl-tiglate"
+ },
+ {
+  "name": "Geranylacetone",
+  "zh_hant": "香葉基丙酮",
+  "zh_hans": "香叶基丙酮",
+  "cas": "3796-70-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/geranylacetone"
+ },
+ {
+  "name": "Germacrene D",
+  "zh_hant": "大根香葉烯D",
+  "zh_hans": "大根香叶烯D",
+  "cas": "23986-74-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/germacrene-d"
+ },
+ {
+  "name": "Ginger essential oil",
+  "zh_hant": "薑油",
+  "zh_hans": "生姜油",
+  "cas": "8007-08-7",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/ginger-essential-oil"
+ },
+ {
+  "name": "Givescone",
+  "zh_hant": "奇華酮",
+  "zh_hans": "奇华酮",
+  "cas": "77851-07-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/givescone"
+ },
+ {
+  "name": "Globalide",
+  "zh_hant": "環十五烯內酯",
+  "zh_hans": "环十五烯内酯",
+  "cas": "34902-57-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/globalide"
+ },
+ {
+  "name": "Globanone",
+  "zh_hant": "8-環十六烯-1-酮",
+  "zh_hans": "8-环十六烯-1-酮",
+  "cas": "3100-36-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/globanone"
+ },
+ {
+  "name": "Glycerol",
+  "zh_hant": "甘油",
+  "zh_hans": "甘油",
+  "cas": "56-81-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/glycerol"
+ },
+ {
+  "name": "Glycolierral",
+  "zh_hant": "常春藤縮醛",
+  "zh_hans": "常春藤缩醛",
+  "cas": "68901-32-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/glycolierral"
+ },
+ {
+  "name": "Grapefruit essential oil",
+  "zh_hant": "葡萄柚油",
+  "zh_hans": "葡萄柚油",
+  "cas": "8016-20-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/grapefruit-essential-oil"
+ },
+ {
+  "name": "Guaiac wood essential oil",
+  "zh_hant": "癒創木油",
+  "zh_hans": "愈创木油",
+  "cas": "8016-23-7",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/guaiac-wood-essential-oil"
+ },
+ {
+  "name": "Guaiacol",
+  "zh_hant": "癒創木酚",
+  "zh_hans": "愈创木酚",
+  "cas": "90-05-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/guaiacol"
+ },
+ {
+  "name": "Guaiyl acetate",
+  "zh_hant": "乙酸癒創木酯",
+  "zh_hans": "乙酸愈创木酯",
+  "cas": "134-28-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/guaiyl-acetate"
+ },
+ {
+  "name": "Guavanate",
+  "zh_hant": "順-5-辛烯酸甲酯",
+  "zh_hans": "顺-5-辛烯酸甲酯",
+  "cas": "41654-15-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/guavanate"
+ },
+ {
+  "name": "Gurjun balsam essential oil",
+  "zh_hant": "古芸香脂油",
+  "zh_hans": "羯布罗香油",
+  "cas": "8030-55-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/gurjun-balsam-essential-oil"
+ },
+ {
+  "name": "Habanolide",
+  "zh_hant": "環十五烯內酯",
+  "zh_hans": "环十五烯内酯",
+  "cas": "111879-80-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/habanolide"
+ },
+ {
+  "name": "Hay absolute",
+  "zh_hant": "乾草原精",
+  "zh_hans": "干草净油",
+  "cas": "8031-00-3",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/hay-absolute"
+ },
+ {
+  "name": "Hedione",
+  "zh_hant": "二氫茉莉酮酸甲酯",
+  "zh_hans": "二氢茉莉酮酸甲酯",
+  "cas": "24851-98-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hedione"
+ },
+ {
+  "name": "Hedione HC",
+  "zh_hant": "高順式二氫茉莉酮酸甲酯",
+  "zh_hans": "高顺式二氢茉莉酮酸甲酯",
+  "cas": "24851-98-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hedione-hc"
+ },
+ {
+  "name": "Helional",
+  "zh_hant": "新洋茉莉醛",
+  "zh_hans": "新洋茉莉醛",
+  "cas": "1205-17-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/helional"
+ },
+ {
+  "name": "Heliotropin (Piperonal)",
+  "zh_hant": "洋茉莉醛",
+  "zh_hans": "洋茉莉醛",
+  "cas": "120-57-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/heliotropin-piperonal"
+ },
+ {
+  "name": "Helvetolide",
+  "zh_hant": "海菲麝香",
+  "zh_hans": "海菲麝香",
+  "cas": "141773-73-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/helvetolide"
+ },
+ {
+  "name": "Heptanal",
+  "zh_hant": "庚醛",
+  "zh_hans": "庚醛",
+  "cas": "111-71-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/heptanal"
+ },
+ {
+  "name": "Herbanate",
+  "zh_hant": "香菠酯",
+  "zh_hans": "香菠酯",
+  "cas": "116126-82-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/herbanate"
+ },
+ {
+  "name": "Herbavert",
+  "zh_hant": "3-乙氧基-1,1,5-三甲基環己烷",
+  "zh_hans": "3-乙氧基-1,1,5-三甲基环己烷",
+  "cas": "67583-77-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/herbavert"
+ },
+ {
+  "name": "Herboxane",
+  "zh_hant": "草本縮醛",
+  "zh_hans": "草本缩醛",
+  "cas": "54546-26-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/herboxane"
+ },
+ {
+  "name": "Hercolyn D",
+  "zh_hant": "氫化松香酸甲酯",
+  "zh_hans": "氢化松香酸甲酯",
+  "cas": "8050-15-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hercolyn-d"
+ },
+ {
+  "name": "Hexanal",
+  "zh_hant": "己醛",
+  "zh_hans": "己醛",
+  "cas": "66-25-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hexanal"
+ },
+ {
+  "name": "Hexanol",
+  "zh_hant": "正己醇",
+  "zh_hans": "正己醇",
+  "cas": "111-27-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hexanol"
+ },
+ {
+  "name": "Hexyl acetate",
+  "zh_hant": "乙酸己酯",
+  "zh_hans": "乙酸己酯",
+  "cas": "142-92-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hexyl-acetate"
+ },
+ {
+  "name": "Hexyl benzoate",
+  "zh_hant": "苯甲酸己酯",
+  "zh_hans": "苯甲酸己酯",
+  "cas": "6789-88-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hexyl-benzoate"
+ },
+ {
+  "name": "Hexyl butyrate",
+  "zh_hant": "丁酸己酯",
+  "zh_hans": "丁酸己酯",
+  "cas": "2639-63-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hexyl-butyrate"
+ },
+ {
+  "name": "Hexyl cinnamaldehyde",
+  "zh_hant": "己基肉桂醛",
+  "zh_hans": "己基肉桂醛",
+  "cas": "101-86-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hexyl-cinnamaldehyde"
+ },
+ {
+  "name": "Hexyl hexanoate",
+  "zh_hant": "己酸己酯",
+  "zh_hans": "己酸己酯",
+  "cas": "6378-65-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hexyl-hexanoate"
+ },
+ {
+  "name": "Hexyl isobutyrate",
+  "zh_hant": "異丁酸己酯",
+  "zh_hans": "异丁酸己酯",
+  "cas": "2349-07-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hexyl-isobutyrate"
+ },
+ {
+  "name": "Hexyl salicylate",
+  "zh_hant": "水楊酸己酯",
+  "zh_hans": "水杨酸己酯",
+  "cas": "6259-76-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hexyl-salicylate"
+ },
+ {
+  "name": "Hivernal Neo",
+  "zh_hant": "新清冬醛",
+  "zh_hans": "新清冬醛",
+  "cas": "300371-33-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hivernal-neo"
+ },
+ {
+  "name": "Homofuraneol",
+  "zh_hant": "乙基呋喃酮",
+  "zh_hans": "乙基呋喃酮",
+  "cas": "27538-10-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/homofuraneol"
+ },
+ {
+  "name": "Hyacintal",
+  "zh_hant": "風信子素",
+  "zh_hans": "风信子素",
+  "cas": "2556-10-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hyacintal"
+ },
+ {
+  "name": "Hydratropic aldehyde dimethyl acetal",
+  "zh_hant": "氫化阿托醛二甲基縮醛",
+  "zh_hans": "氢化阿托醛二甲基缩醛",
+  "cas": "90-87-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hydratropic-aldehyde-dimethyl-acetal"
+ },
+ {
+  "name": "Hydroxycitronellal",
+  "zh_hant": "羥基香茅醛",
+  "zh_hans": "羟基香茅醛",
+  "cas": "107-75-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hydroxycitronellal"
+ },
+ {
+  "name": "Hydroxycitronellol",
+  "zh_hant": "羥基香茅醇",
+  "zh_hans": "羟基香茅醇",
+  "cas": "107-74-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/hydroxycitronellol"
+ },
+ {
+  "name": "Hyssop essential oil",
+  "zh_hant": "牛膝草油",
+  "zh_hans": "海索草油",
+  "cas": "8006-83-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/hyssop-essential-oil"
+ },
+ {
+  "name": "Indocolore",
+  "zh_hant": "α-乙醯氧基苯乙烯",
+  "zh_hans": "α-乙酰氧基苯乙烯",
+  "cas": "2206-94-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/indocolore"
+ },
+ {
+  "name": "Indoflor",
+  "zh_hant": "4,4a,5,9b-四氫茚并[1,2-d]-1,3-二噁烷",
+  "zh_hans": "4,4a,5,9b-四氢茚并[1,2-d]-1,3-二恶烷",
+  "cas": "18096-62-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/indoflor"
+ },
+ {
+  "name": "Indolarome",
+  "zh_hant": "茚滿噁烷",
+  "zh_hans": "茚满噁烷",
+  "cas": "2276-41-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/indolarome"
+ },
+ {
+  "name": "Indole",
+  "zh_hant": "吲哚",
+  "zh_hans": "吲哚",
+  "cas": "120-72-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/indole"
+ },
+ {
+  "name": "Irisantheme",
+  "zh_hant": "α-異甲基紫羅蘭酮",
+  "zh_hans": "α-异甲基紫罗兰酮",
+  "cas": "15789-90-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/irisantheme"
+ },
+ {
+  "name": "Irisnitrile",
+  "zh_hant": "鳶尾腈",
+  "zh_hans": "鸢尾腈",
+  "cas": "29127-83-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/irisnitrile"
+ },
+ {
+  "name": "Irisone Pure",
+  "zh_hant": "紫羅蘭酮",
+  "zh_hans": "紫罗兰酮",
+  "cas": "8013-90-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/irisone-pure"
+ },
+ {
+  "name": "Irotyl",
+  "zh_hant": "2-乙基己酸乙酯",
+  "zh_hans": "2-乙基己酸乙酯",
+  "cas": "2983-37-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/irotyl"
+ },
+ {
+  "name": "Iso E Super",
+  "zh_hant": "龍涎酮",
+  "zh_hans": "龙涎酮",
+  "cas": "54464-57-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/iso-e-super"
+ },
+ {
+  "name": "Isoamyl acetate",
+  "zh_hant": "乙酸異戊酯",
+  "zh_hans": "乙酸异戊酯",
+  "cas": "123-92-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isoamyl-acetate"
+ },
+ {
+  "name": "Isoamyl Butyrate",
+  "zh_hant": "丁酸異戊酯",
+  "zh_hans": "丁酸异戊酯",
+  "cas": "106-27-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isoamyl-butyrate"
+ },
+ {
+  "name": "Isoamyl caproate",
+  "zh_hant": "己酸異戊酯",
+  "zh_hans": "己酸异戊酯",
+  "cas": "2198-61-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isoamyl-caproate"
+ },
+ {
+  "name": "Isoamyl isobutyrate",
+  "zh_hant": "異丁酸異戊酯",
+  "zh_hans": "异丁酸异戊酯",
+  "cas": "2050-01-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isoamyl-isobutyrate"
+ },
+ {
+  "name": "Isoamyl isovalerate",
+  "zh_hant": "異戊酸異戊酯",
+  "zh_hans": "异戊酸异戊酯",
+  "cas": "659-70-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/amyl-isovalerate"
+ },
+ {
+  "name": "Isoamyl salicylate",
+  "zh_hant": "水楊酸異戊酯",
+  "zh_hans": "水杨酸异戊酯",
+  "cas": "87-20-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isoamyl-salicylate"
+ },
+ {
+  "name": "Isoborneol",
+  "zh_hant": "異龍腦",
+  "zh_hans": "异龙脑",
+  "cas": "124-76-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isoborneol"
+ },
+ {
+  "name": "Isobornyl acetate",
+  "zh_hant": "乙酸異龍腦酯",
+  "zh_hans": "乙酸异龙脑酯",
+  "cas": "125-12-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isobornyl-acetate"
+ },
+ {
+  "name": "Isobornyl cyclohexanol",
+  "zh_hant": "異龍腦基環己醇",
+  "zh_hans": "异龙脑基环己醇",
+  "cas": "3407-42-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isobornyl-cyclohexanol"
+ },
+ {
+  "name": "Isobutavan",
+  "zh_hant": "香草醛異丁酸酯",
+  "zh_hans": "异丁酸香兰素酯",
+  "cas": "20665-85-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isobutavan"
+ },
+ {
+  "name": "Isobutyl acetate",
+  "zh_hant": "乙酸異丁酯",
+  "zh_hans": "乙酸异丁酯",
+  "cas": "110-19-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isobutyl-acetate"
+ },
+ {
+  "name": "Isobutyl phenylacetate",
+  "zh_hant": "苯乙酸異丁酯",
+  "zh_hans": "苯乙酸异丁酯",
+  "cas": "102-13-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isobutyl-phenylacetate"
+ },
+ {
+  "name": "Isobutyl quinoline",
+  "zh_hant": "異丁基喹啉",
+  "zh_hans": "异丁基喹啉",
+  "cas": "1333-58-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isobutyl-quinoline"
+ },
+ {
+  "name": "Isobutyl salicylate",
+  "zh_hant": "水楊酸異丁酯",
+  "zh_hans": "水杨酸异丁酯",
+  "cas": "87-19-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isobutyl-salicylate"
+ },
+ {
+  "name": "Isobutyraldehyde",
+  "zh_hant": "異丁醛",
+  "zh_hans": "异丁醛",
+  "cas": "78-84-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isobutyraldehyde"
+ },
+ {
+  "name": "Isobutyric acid",
+  "zh_hant": "異丁酸",
+  "zh_hans": "异丁酸",
+  "cas": "79-31-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isobutyric-acid"
+ },
+ {
+  "name": "Isocyclocitral",
+  "zh_hant": "異環檸檬醛",
+  "zh_hans": "异环柠檬醛",
+  "cas": "1335-66-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isocyclocitral"
+ },
+ {
+  "name": "Isocyclogeraniol",
+  "zh_hant": "異環香葉醇",
+  "zh_hans": "异环香叶醇",
+  "cas": "68527-77-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isocyclogeraniol"
+ },
+ {
+  "name": "Isoeugenol",
+  "zh_hant": "異丁香酚",
+  "zh_hans": "异丁香酚",
+  "cas": "97-54-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isoeugenol"
+ },
+ {
+  "name": "Isoeugenyl acetate",
+  "zh_hant": "乙酸異丁香酚酯",
+  "zh_hans": "乙酸异丁香酚酯",
+  "cas": "5912-87-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isoeugenyl-acetate"
+ },
+ {
+  "name": "Isopentyrate",
+  "zh_hant": "2-甲基丙酸-1,3-二甲基-3-丁烯酯",
+  "zh_hans": "2-甲基丙酸-1,3-二甲基-3-丁烯酯",
+  "cas": "80118-06-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isopentyrate"
+ },
+ {
+  "name": "Isopropyl 2-methylbutyrate",
+  "zh_hant": "2-甲基丁酸異丙酯",
+  "zh_hans": "2-甲基丁酸异丙酯",
+  "cas": "66576-71-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isopropyl-2-methylbutyrate"
+ },
+ {
+  "name": "Isopropyl myristate",
+  "zh_hant": "肉豆蔻酸異丙酯",
+  "zh_hans": "肉豆蔻酸异丙酯",
+  "cas": "110-27-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isopropyl-myristate"
+ },
+ {
+  "name": "Isopropyl quinoline",
+  "zh_hant": "6-異丙基喹啉",
+  "zh_hans": "6-异丙基喹啉",
+  "cas": "135-79-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isopropyl-quinoline"
+ },
+ {
+  "name": "Isopulegol",
+  "zh_hant": "(-)-異胡薄荷醇",
+  "zh_hans": "(-)-异胡薄荷醇",
+  "cas": "89-79-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/isopulegol"
+ },
+ {
+  "name": "Jasmatone",
+  "zh_hant": "2-己基環戊酮",
+  "zh_hans": "2-己基环戊酮",
+  "cas": "13074-65-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/jasmatone"
+ },
+ {
+  "name": "Jasmine grandiflorum absolute",
+  "zh_hant": "大花茉莉原精",
+  "zh_hans": "大花茉莉净油",
+  "cas": "8022-96-6",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/jasmine-grandiflorum-absolute"
+ },
+ {
+  "name": "Jasmine lactone",
+  "zh_hant": "茉莉內酯",
+  "zh_hans": "茉莉内酯",
+  "cas": "25524-95-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/jasmine-lactone"
+ },
+ {
+  "name": "Jasmine sambac absolute",
+  "zh_hant": "小花茉莉原精",
+  "zh_hans": "小花茉莉净油",
+  "cas": "1034798-23-6",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/jasmine-sambac-absolute"
+ },
+ {
+  "name": "Jasmolactone",
+  "zh_hant": "茉莉內酯",
+  "zh_hans": "茉莉内酯",
+  "cas": "32764-98-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/jasmolactone"
+ },
+ {
+  "name": "Jasmonyl",
+  "zh_hant": "茉莉吡喃",
+  "zh_hans": "茉莉吡喃",
+  "cas": "18871-14-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/jasmonyl"
+ },
+ {
+  "name": "Javanol",
+  "zh_hant": "爪哇檀香",
+  "zh_hans": "爪哇檀香",
+  "cas": "198404-98-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/javanol"
+ },
+ {
+  "name": "Juniper berry essential oil",
+  "zh_hant": "杜松漿果油",
+  "zh_hans": "杜松籽油",
+  "cas": "8002-68-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/juniper-berry-essential-oil"
+ },
+ {
+  "name": "Karanal",
+  "zh_hant": "卡拉花醛",
+  "zh_hans": "卡拉花醛",
+  "cas": "117933-89-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/karanal"
+ },
+ {
+  "name": "Kephalis",
+  "zh_hant": "加菲力士",
+  "zh_hans": "加菲力士",
+  "cas": "36306-87-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/kephalis"
+ },
+ {
+  "name": "Koavone",
+  "zh_hant": "木蘭酮",
+  "zh_hans": "木兰酮",
+  "cas": "81786-73-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/koavone"
+ },
+ {
+  "name": "Kohinool",
+  "zh_hant": "高馨醇",
+  "zh_hans": "高馨醇",
+  "cas": "81787-06-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/kohinool"
+ },
+ {
+  "name": "Koumalactone",
+  "zh_hant": "二氫薄荷內酯",
+  "zh_hans": "二氢薄荷内酯",
+  "cas": "92015-65-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/koumalactone"
+ },
+ {
+  "name": "l-Bornyl acetate",
+  "zh_hant": "左旋乙酸冰片酯",
+  "zh_hans": "左旋乙酸冰片酯",
+  "cas": "5655-61-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/l-bornyl-acetate"
+ },
+ {
+  "name": "l-Carvone",
+  "zh_hant": "左旋香芹酮",
+  "zh_hans": "左旋香芹酮",
+  "cas": "6485-40-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/l-carvone"
+ },
+ {
+  "name": "l-Citronellol",
+  "zh_hant": "左旋香茅醇",
+  "zh_hans": "左旋香茅醇",
+  "cas": "7540-51-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/l-citronellol"
+ },
+ {
+  "name": "l-Limonene",
+  "zh_hant": "左旋檸檬烯",
+  "zh_hans": "左旋柠檬烯",
+  "cas": "5989-54-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/l-limonene"
+ },
+ {
+  "name": "l-Menthol",
+  "zh_hant": "左旋薄荷醇",
+  "zh_hans": "左旋薄荷醇",
+  "cas": "2216-51-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/l-menthol"
+ },
+ {
+  "name": "Labdanum absolute",
+  "zh_hant": "勞丹脂原精",
+  "zh_hans": "赖百当净油",
+  "cas": "8016-26-0",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/labdanum-absolute"
+ },
+ {
+  "name": "Labdanum essential oil",
+  "zh_hant": "勞丹脂油",
+  "zh_hans": "赖百当油",
+  "cas": "8016-26-0",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/labdanum-essential-oil"
+ },
+ {
+  "name": "Labdanum resinoid",
+  "zh_hant": "勞丹脂樹脂",
+  "zh_hans": "赖百当树脂",
+  "cas": "89997-74-0",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/labdanum-resinoid"
+ },
+ {
+  "name": "Labienoxime",
+  "zh_hant": "黑醋栗肟",
+  "zh_hans": "黑加仑肟",
+  "cas": "81783-01-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/labienoxime"
+ },
+ {
+  "name": "Laitone",
+  "zh_hant": "8-異丙基-1-氧雜螺[4.5]癸-2-酮",
+  "zh_hans": "8-异丙基-1-氧杂螺[4.5]癸-2-酮",
+  "cas": "4625-90-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/laitone"
+ },
+ {
+  "name": "Laurel leaf essential oil",
+  "zh_hant": "月桂葉油",
+  "zh_hans": "月桂叶油",
+  "cas": "8007-48-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/laurel-leaf-essential-oil"
+ },
+ {
+  "name": "Lauryl acetate",
+  "zh_hant": "乙酸月桂酯",
+  "zh_hans": "乙酸月桂酯",
+  "cas": "112-66-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/lauryl-acetate"
+ },
+ {
+  "name": "Lauryl alcohol",
+  "zh_hant": "月桂醇",
+  "zh_hans": "月桂醇",
+  "cas": "112-53-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/lauryl-alcohol"
+ },
+ {
+  "name": "Lavandin essential oil",
+  "zh_hant": "醒目薰衣草油",
+  "zh_hans": "杂薰衣草油",
+  "cas": "8022-15-9",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/lavandin-essential-oil"
+ },
+ {
+  "name": "Lavender absolute",
+  "zh_hant": "薰衣草原精",
+  "zh_hans": "薰衣草净油",
+  "cas": "8000-28-0",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/lavender-absolute"
+ },
+ {
+  "name": "Lavender aldehyde",
+  "zh_hant": "薰衣草醛",
+  "zh_hans": "薰衣草醛",
+  "cas": "35158-25-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/lavender-aldehyde"
+ },
+ {
+  "name": "Lavender essential oil",
+  "zh_hant": "薰衣草油",
+  "zh_hans": "薰衣草油",
+  "cas": "8000-28-0",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/lavender-essential-oil"
+ },
+ {
+  "name": "Leaf acetal",
+  "zh_hant": "葉醇縮醛",
+  "zh_hans": "叶醇缩醛",
+  "cas": "28069-74-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/leaf-acetal"
+ },
+ {
+  "name": "Lemon balm essential oil",
+  "zh_hant": "蜜蜂花油",
+  "zh_hans": "香蜂花油",
+  "cas": "8014-71-9",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/lemon-balm-essential-oil"
+ },
+ {
+  "name": "Lemon essential oil",
+  "zh_hant": "檸檬油",
+  "zh_hans": "柠檬油",
+  "cas": "8008-56-8",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/lemon-essential-oil"
+ },
+ {
+  "name": "Lemon petitgrain essential oil",
+  "zh_hant": "檸檬葉油",
+  "zh_hans": "柠檬叶油",
+  "cas": "8048-51-9",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/lemon-petitgrain-essential-oil"
+ },
+ {
+  "name": "Lemon terpenes",
+  "zh_hant": "檸檬萜烯",
+  "zh_hans": "柠檬萜烯",
+  "cas": "68917-33-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/lemon-terpenes"
+ },
+ {
+  "name": "Lemon verbena essential oil",
+  "zh_hant": "檸檬馬鞭草油",
+  "zh_hans": "柠檬马鞭草油",
+  "cas": "8024-12-2",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/lemon-verbena-essential-oil"
+ },
+ {
+  "name": "Lemongrass essential oil",
+  "zh_hant": "檸檬草油",
+  "zh_hans": "柠檬草油",
+  "cas": "8007-02-1",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/lemongrass-essential-oil"
+ },
+ {
+  "name": "Lemonile",
+  "zh_hant": "乙基檸檬腈",
+  "zh_hans": "乙基柠檬腈",
+  "cas": "61792-11-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/lemonile"
+ },
+ {
+  "name": "Liffarome",
+  "zh_hant": "順式-3-己烯醇碳酸甲酯",
+  "zh_hans": "顺式-3-己烯醇碳酸甲酯",
+  "cas": "67633-96-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/liffarome"
+ },
+ {
+  "name": "Ligustral",
+  "zh_hant": "女貞醛",
+  "zh_hans": "女贞醛",
+  "cas": "68039-49-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ligustral"
+ },
+ {
+  "name": "Lilac acetaldehyde",
+  "zh_hant": "對甲基苯乙醛",
+  "zh_hans": "对甲基苯乙醛",
+  "cas": "104-09-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/lilac-acetaldehyde"
+ },
+ {
+  "name": "Lilial",
+  "zh_hant": "鈴蘭醛",
+  "zh_hans": "铃兰醛",
+  "cas": "80-54-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/lilial"
+ },
+ {
+  "name": "Lilyflore",
+  "zh_hant": "風鈴醇",
+  "zh_hans": "风铃醇",
+  "cas": "285977-85-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/lilyflore"
+ },
+ {
+  "name": "Lime essential oil",
+  "zh_hant": "萊姆油",
+  "zh_hans": "白柠檬油",
+  "cas": "8008-26-2",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/lime-essential-oil"
+ },
+ {
+  "name": "Lime Oxide",
+  "zh_hant": "萊姆氧化物",
+  "zh_hans": "青柠氧化物",
+  "cas": "73018-51-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/lime-oxide"
+ },
+ {
+  "name": "Limediene",
+  "zh_hant": "甲基環己二烯",
+  "zh_hans": "甲基环己二烯",
+  "cas": "30640-46-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/limediene"
+ },
+ {
+  "name": "Linalool",
+  "zh_hant": "芳樟醇",
+  "zh_hans": "芳樟醇",
+  "cas": "78-70-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/linalool"
+ },
+ {
+  "name": "Linalool oxide",
+  "zh_hant": "氧化芳樟醇",
+  "zh_hans": "氧化芳樟醇",
+  "cas": "1365-19-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/linalool-oxide"
+ },
+ {
+  "name": "Linalyl acetate",
+  "zh_hant": "乙酸芳樟酯",
+  "zh_hans": "乙酸芳樟酯",
+  "cas": "115-95-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/linalyl-acetate"
+ },
+ {
+  "name": "Linalyl anthranilate",
+  "zh_hant": "鄰胺基苯甲酸芳樟酯",
+  "zh_hans": "邻氨基苯甲酸芳樟酯",
+  "cas": "7149-26-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/linalyl-anthranilate"
+ },
+ {
+  "name": "Linalyl benzoate",
+  "zh_hant": "苯甲酸芳樟酯",
+  "zh_hans": "苯甲酸芳樟酯",
+  "cas": "126-64-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/linalyl-benzoate"
+ },
+ {
+  "name": "Linalyl isobutyrate",
+  "zh_hant": "異丁酸芳樟酯",
+  "zh_hans": "异丁酸芳樟酯",
+  "cas": "78-35-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/linalyl-isobutyrate"
+ },
+ {
+  "name": "Linalyl propionate",
+  "zh_hant": "丙酸芳樟酯",
+  "zh_hans": "丙酸芳樟酯",
+  "cas": "144-39-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/linalyl-propionate"
+ },
+ {
+  "name": "Litsea cubeba essential oil",
+  "zh_hant": "山雞椒油",
+  "zh_hans": "山苍子油",
+  "cas": "68855-99-2",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/litsea-cubeba-essential-oil"
+ },
+ {
+  "name": "Lyral",
+  "zh_hant": "新鈴蘭醛",
+  "zh_hans": "新铃兰醛",
+  "cas": "31906-04-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/lyral"
+ },
+ {
+  "name": "Mace essential oil",
+  "zh_hant": "肉豆蔻衣油",
+  "zh_hans": "肉豆蔻衣油",
+  "cas": "8007-12-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/mace-essential-oil"
+ },
+ {
+  "name": "Magnol",
+  "zh_hant": "木蘭醇",
+  "zh_hans": "木兰醇",
+  "cas": "224790-80-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/magnol"
+ },
+ {
+  "name": "Magnolan",
+  "zh_hant": "曼可羅蘭",
+  "zh_hans": "曼可罗兰",
+  "cas": "27606-09-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/magnolan"
+ },
+ {
+  "name": "Magnolia Decadienal",
+  "zh_hant": "4,8-二甲基-4,9-癸二烯醛",
+  "zh_hans": "4,8-二甲基-4,9-癸二烯醛",
+  "cas": "71077-31-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/magnolia-decadienal"
+ },
+ {
+  "name": "Majantol",
+  "zh_hant": "美研醇",
+  "zh_hans": "美研醇",
+  "cas": "103694-68-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/majantol"
+ },
+ {
+  "name": "Maltol",
+  "zh_hant": "麥芽酚",
+  "zh_hans": "麦芽酚",
+  "cas": "118-71-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/maltol"
+ },
+ {
+  "name": "Maltyl isobutyrate",
+  "zh_hant": "異丁酸麥芽酚酯",
+  "zh_hans": "异丁酸麦芽酚酯",
+  "cas": "65416-14-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/maltyl-isobutyrate"
+ },
+ {
+  "name": "Mandarin essential oil",
+  "zh_hant": "橘油",
+  "zh_hans": "橘子油",
+  "cas": "8008-31-9",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/mandarin-essential-oil"
+ },
+ {
+  "name": "Manzanate",
+  "zh_hant": "2-甲基戊酸乙酯",
+  "zh_hans": "2-甲基戊酸乙酯",
+  "cas": "39255-32-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/manzanate"
+ },
+ {
+  "name": "Marjoram essential oil",
+  "zh_hant": "甜馬鬱蘭油",
+  "zh_hans": "甘牛至油",
+  "cas": "8015-01-8",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/marjoram-essential-oil"
+ },
+ {
+  "name": "Mayol",
+  "zh_hant": "五月鈴蘭醇",
+  "zh_hans": "五月铃兰醇",
+  "cas": "13828-37-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/mayol"
+ },
+ {
+  "name": "Melafleur",
+  "zh_hant": "1,2,3,4,5,6,7,8-八氫-8,8-二甲基萘-2-甲醛",
+  "zh_hans": "1,2,3,4,5,6,7,8-八氢-8,8-二甲基萘-2-甲醛",
+  "cas": "68991-97-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/melafleur"
+ },
+ {
+  "name": "Melonal",
+  "zh_hant": "甜瓜醛",
+  "zh_hans": "甜瓜醛",
+  "cas": "106-72-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/melonal"
+ },
+ {
+  "name": "Melozone",
+  "zh_hant": "甜瓜醛",
+  "zh_hans": "甜瓜醛",
+  "cas": "30772-79-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/melozone"
+ },
+ {
+  "name": "Menthone",
+  "zh_hant": "薄荷酮",
+  "zh_hans": "薄荷酮",
+  "cas": "89-80-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/menthone"
+ },
+ {
+  "name": "Methional",
+  "zh_hant": "甲硫基丙醛",
+  "zh_hans": "甲硫基丙醛",
+  "cas": "3268-49-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methional"
+ },
+ {
+  "name": "Methyl 2-methylbutyrate",
+  "zh_hant": "2-甲基丁酸甲酯",
+  "zh_hans": "2-甲基丁酸甲酯",
+  "cas": "868-57-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-2-methylbutyrate"
+ },
+ {
+  "name": "Methyl Amyl Ketone",
+  "zh_hant": "2-庚酮",
+  "zh_hans": "2-庚酮",
+  "cas": "110-43-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-amyl-ketone"
+ },
+ {
+  "name": "Methyl anthranilate",
+  "zh_hant": "鄰胺基苯甲酸甲酯",
+  "zh_hans": "邻氨基苯甲酸甲酯",
+  "cas": "134-20-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-anthranilate"
+ },
+ {
+  "name": "Methyl benzoate",
+  "zh_hant": "苯甲酸甲酯",
+  "zh_hans": "苯甲酸甲酯",
+  "cas": "93-58-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-benzoate"
+ },
+ {
+  "name": "Methyl cedryl ketone",
+  "zh_hant": "甲基柏木酮",
+  "zh_hans": "甲基柏木酮",
+  "cas": "73398-84-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-cedryl-ketone"
+ },
+ {
+  "name": "Methyl chavicol",
+  "zh_hant": "草蒿腦",
+  "zh_hans": "草蒿脑",
+  "cas": "140-67-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-chavicol"
+ },
+ {
+  "name": "Methyl cinnamate",
+  "zh_hant": "肉桂酸甲酯",
+  "zh_hans": "肉桂酸甲酯",
+  "cas": "1754-62-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-cinnamate"
+ },
+ {
+  "name": "Methyl cyclopentenolone",
+  "zh_hant": "甲基環戊烯醇酮",
+  "zh_hans": "甲基环戊烯醇酮",
+  "cas": "80-71-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-cyclopentenolone"
+ },
+ {
+  "name": "Methyl Diantilis",
+  "zh_hant": "2-乙氧基-4-(甲氧基甲基)苯酚",
+  "zh_hans": "2-乙氧基-4-(甲氧基甲基)苯酚",
+  "cas": "5595-79-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-diantilis"
+ },
+ {
+  "name": "Methyl dihydroisojasmonate",
+  "zh_hant": "二氫異茉莉酮酸甲酯",
+  "zh_hans": "二氢异茉莉酮酸甲酯",
+  "cas": "37172-53-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-dihydroisojasmonate"
+ },
+ {
+  "name": "Methyl eugenol",
+  "zh_hant": "甲基丁香酚",
+  "zh_hans": "甲基丁香酚",
+  "cas": "93-15-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-eugenol"
+ },
+ {
+  "name": "Methyl geranate",
+  "zh_hant": "香葉酸甲酯",
+  "zh_hans": "香叶酸甲酯",
+  "cas": "1189-09-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-geranate"
+ },
+ {
+  "name": "Methyl heptenone",
+  "zh_hant": "甲基庚烯酮",
+  "zh_hans": "甲基庚烯酮",
+  "cas": "110-93-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-heptenone"
+ },
+ {
+  "name": "Methyl hexanoate",
+  "zh_hant": "己酸甲酯",
+  "zh_hans": "己酸甲酯",
+  "cas": "106-70-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-hexanoate"
+ },
+ {
+  "name": "Methyl Hexyl Ketone",
+  "zh_hant": "2-辛酮",
+  "zh_hans": "2-辛酮",
+  "cas": "111-13-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-hexyl-ketone"
+ },
+ {
+  "name": "Methyl ionone",
+  "zh_hant": "甲基紫羅蘭酮",
+  "zh_hans": "甲基紫罗兰酮",
+  "cas": "1335-46-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-ionone"
+ },
+ {
+  "name": "Methyl jasmonate",
+  "zh_hant": "茉莉酮酸甲酯",
+  "zh_hans": "茉莉酮酸甲酯",
+  "cas": "39924-52-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-jasmonate"
+ },
+ {
+  "name": "Methyl Laitone",
+  "zh_hant": "椰子酮",
+  "zh_hans": "椰子酮",
+  "cas": "94201-19-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-laitone"
+ },
+ {
+  "name": "Methyl lavender ketone",
+  "zh_hant": "甲基薰衣草酮",
+  "zh_hans": "甲基薰衣草酮",
+  "cas": "67633-95-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-lavender-ketone"
+ },
+ {
+  "name": "Methyl linoleate",
+  "zh_hant": "亞油酸甲酯",
+  "zh_hans": "亚油酸甲酯",
+  "cas": "112-63-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-linoleate"
+ },
+ {
+  "name": "Methyl nonyl ketone",
+  "zh_hant": "甲基壬基甲酮",
+  "zh_hans": "甲基壬基甲酮",
+  "cas": "112-12-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-nonyl-ketone"
+ },
+ {
+  "name": "Methyl octine carbonate",
+  "zh_hant": "辛炔羧酸甲酯",
+  "zh_hans": "辛炔羧酸甲酯",
+  "cas": "111-80-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-octine-carbonate"
+ },
+ {
+  "name": "Methyl Pamplemousse",
+  "zh_hant": "圓柚甲烷",
+  "zh_hans": "圆柚甲烷",
+  "cas": "67674-46-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-pamplemousse"
+ },
+ {
+  "name": "Methyl phenylacetate",
+  "zh_hant": "苯乙酸甲酯",
+  "zh_hans": "苯乙酸甲酯",
+  "cas": "101-41-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-phenylacetate"
+ },
+ {
+  "name": "Methyl salicylate",
+  "zh_hant": "水楊酸甲酯",
+  "zh_hans": "水杨酸甲酯",
+  "cas": "119-36-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-salicylate"
+ },
+ {
+  "name": "Methyl tuberate",
+  "zh_hant": "晚香玉內酯",
+  "zh_hans": "晚香玉内酯",
+  "cas": "33673-62-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/methyl-tuberate"
+ },
+ {
+  "name": "Mimosa absolute",
+  "zh_hant": "銀荊原精",
+  "zh_hans": "银白金合欢净油",
+  "cas": "8031-03-6",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/mimosa-absolute"
+ },
+ {
+  "name": "Montaverdi",
+  "zh_hant": "環丙烷甲酸順-3-己烯酯",
+  "zh_hans": "环丙烷甲酸顺-3-己烯酯",
+  "cas": "188570-78-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/montaverdi"
+ },
+ {
+  "name": "Mugetanol",
+  "zh_hant": "1-(4-異丙基環己基)乙醇",
+  "zh_hans": "1-(4-异丙基环己基)乙醇",
+  "cas": "63767-86-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/mugetanol"
+ },
+ {
+  "name": "Muguesia",
+  "zh_hant": "3-甲基-4-苯基-2-丁醇",
+  "zh_hans": "3-甲基-4-苯基-2-丁醇",
+  "cas": "56836-93-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/muguesia"
+ },
+ {
+  "name": "Muguet nitrile",
+  "zh_hant": "3-甲基-5-苯基戊腈",
+  "zh_hans": "3-甲基-5-苯基戊腈",
+  "cas": "54089-83-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/muguet-nitrile"
+ },
+ {
+  "name": "Muscenone",
+  "zh_hant": "甲基環十五烯酮",
+  "zh_hans": "甲基环十五烯酮",
+  "cas": "82356-51-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/muscenone"
+ },
+ {
+  "name": "Muscenone delta",
+  "zh_hant": "麝香烯酮",
+  "zh_hans": "麝香烯酮",
+  "cas": "63314-79-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/muscenone-delta"
+ },
+ {
+  "name": "Muscone",
+  "zh_hant": "麝香酮",
+  "zh_hans": "麝香酮",
+  "cas": "541-91-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/muscone"
+ },
+ {
+  "name": "Musk ambrette",
+  "zh_hant": "葵子麝香",
+  "zh_hans": "葵子麝香",
+  "cas": "83-66-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/musk-ambrette"
+ },
+ {
+  "name": "Musk ketone",
+  "zh_hant": "酮麝香",
+  "zh_hans": "酮麝香",
+  "cas": "81-14-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/musk-ketone"
+ },
+ {
+  "name": "Musk xylene",
+  "zh_hant": "二甲苯麝香",
+  "zh_hans": "二甲苯麝香",
+  "cas": "81-15-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/musk-xylene"
+ },
+ {
+  "name": "Myrac Aldehyde",
+  "zh_hant": "柑青醛",
+  "zh_hans": "柑青醛",
+  "cas": "37677-14-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/myrac-aldehyde"
+ },
+ {
+  "name": "Myraldyl acetate",
+  "zh_hant": "乙酸柑青酯",
+  "zh_hans": "乙酸柑青酯",
+  "cas": "72403-67-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/myraldyl-acetate"
+ },
+ {
+  "name": "Myrascone",
+  "zh_hant": "2-乙基-3,6,6-三甲基環己烯-1-羧酸乙酯",
+  "zh_hans": "2-乙基-3,6,6-三甲基环己烯-1-羧酸乙酯",
+  "cas": "94333-50-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/myrascone"
+ },
+ {
+  "name": "Myrcene",
+  "zh_hant": "月桂烯",
+  "zh_hans": "月桂烯",
+  "cas": "123-35-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/myrcene"
+ },
+ {
+  "name": "Myroxyde",
+  "zh_hant": "2,2-二甲基-3-(3-甲基-2,4-戊二烯基)環氧乙烷",
+  "zh_hans": "2,2-二甲基-3-(3-甲基-2,4-戊二烯基)环氧乙烷",
+  "cas": "69103-20-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/myroxyde"
+ },
+ {
+  "name": "Myrrh essential oil",
+  "zh_hant": "沒藥油",
+  "zh_hans": "没药油",
+  "cas": "8016-37-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/myrrh-essential-oil"
+ },
+ {
+  "name": "Myrrh resinoid",
+  "zh_hant": "沒藥樹脂",
+  "zh_hans": "没药香树脂",
+  "cas": "8016-37-3",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/myrrh-resinoid"
+ },
+ {
+  "name": "Myrtle essential oil",
+  "zh_hant": "香桃木油",
+  "zh_hans": "香桃木油",
+  "cas": "8008-46-6",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/myrtle-essential-oil"
+ },
+ {
+  "name": "Narcissus absolute",
+  "zh_hant": "水仙原精",
+  "zh_hans": "水仙净油",
+  "cas": "68917-12-4",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/narcissus-absolute"
+ },
+ {
+  "name": "Nectarate",
+  "zh_hant": "丁酸三環癸烯酯",
+  "zh_hans": "丁酸三环癸烯酯",
+  "cas": "113889-23-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nectarate"
+ },
+ {
+  "name": "Nectaryl",
+  "zh_hant": "桃酮",
+  "zh_hans": "桃酮",
+  "cas": "95962-14-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nectaryl"
+ },
+ {
+  "name": "Neofolione",
+  "zh_hant": "2-壬烯酸甲酯",
+  "zh_hans": "2-壬烯酸甲酯",
+  "cas": "111-79-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/neofolione"
+ },
+ {
+  "name": "Neral",
+  "zh_hant": "橙花醛",
+  "zh_hans": "橙花醛",
+  "cas": "106-26-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/neral"
+ },
+ {
+  "name": "Nerol",
+  "zh_hant": "橙花醇",
+  "zh_hans": "橙花醇",
+  "cas": "106-25-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nerol"
+ },
+ {
+  "name": "Nerol oxide",
+  "zh_hant": "橙花氧化物",
+  "zh_hans": "橙花氧化物",
+  "cas": "1786-08-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nerol-oxide"
+ },
+ {
+  "name": "Neroli essential oil",
+  "zh_hant": "橙花油",
+  "zh_hans": "橙花油",
+  "cas": "8016-38-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/neroli-essential-oil"
+ },
+ {
+  "name": "Nerolidol",
+  "zh_hant": "橙花叔醇",
+  "zh_hans": "橙花叔醇",
+  "cas": "7212-44-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nerolidol"
+ },
+ {
+  "name": "Neroline",
+  "zh_hant": "β-萘乙醚",
+  "zh_hans": "β-萘乙醚",
+  "cas": "93-18-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/neroline"
+ },
+ {
+  "name": "Neryl acetate",
+  "zh_hant": "乙酸橙花酯",
+  "zh_hans": "乙酸橙花酯",
+  "cas": "141-12-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/neryl-acetate"
+ },
+ {
+  "name": "Nirvanolide",
+  "zh_hant": "尼瓦內酯",
+  "zh_hans": "尼瓦内酯",
+  "cas": "329925-33-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nirvanolide"
+ },
+ {
+  "name": "Nonadyl",
+  "zh_hant": "6,8-二甲基-2-壬醇",
+  "zh_hans": "6,8-二甲基-2-壬醇",
+  "cas": "70214-77-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nonadyl"
+ },
+ {
+  "name": "Nonanol",
+  "zh_hant": "壬醇",
+  "zh_hans": "壬醇",
+  "cas": "143-08-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nonanol"
+ },
+ {
+  "name": "Nonyl acetate",
+  "zh_hant": "乙酸壬酯",
+  "zh_hans": "乙酸壬酯",
+  "cas": "143-13-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nonyl-acetate"
+ },
+ {
+  "name": "Nootkatone",
+  "zh_hant": "諾卡酮",
+  "zh_hans": "诺卡酮",
+  "cas": "4674-50-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nootkatone"
+ },
+ {
+  "name": "Nopyl acetate",
+  "zh_hant": "乙酸諾卜酯",
+  "zh_hans": "乙酸诺卜酯",
+  "cas": "35836-72-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/nopyl-acetate"
+ },
+ {
+  "name": "Nutmeg essential oil",
+  "zh_hant": "肉豆蔻油",
+  "zh_hans": "肉豆蔻油",
+  "cas": "8008-45-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/nutmeg-essential-oil"
+ },
+ {
+  "name": "Oakmoss absolute",
+  "zh_hant": "橡木苔原精",
+  "zh_hans": "橡苔净油",
+  "cas": "9000-50-4",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/oakmoss-absolute"
+ },
+ {
+  "name": "Oakmoss resinoid",
+  "zh_hant": "橡木苔樹脂",
+  "zh_hans": "橡苔浸膏",
+  "cas": "9000-50-4",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/oakmoss-resinoid"
+ },
+ {
+  "name": "Octanal",
+  "zh_hant": "辛醛",
+  "zh_hans": "辛醛",
+  "cas": "124-13-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/octanal"
+ },
+ {
+  "name": "Octanoic acid",
+  "zh_hant": "辛酸",
+  "zh_hans": "辛酸",
+  "cas": "124-07-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/octanoic-acid"
+ },
+ {
+  "name": "Octanol",
+  "zh_hant": "正辛醇",
+  "zh_hans": "正辛醇",
+  "cas": "111-87-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/octanol"
+ },
+ {
+  "name": "Octyl acetate",
+  "zh_hant": "乙酸辛酯",
+  "zh_hans": "乙酸辛酯",
+  "cas": "112-14-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/octyl-acetate"
+ },
+ {
+  "name": "Okoumal",
+  "zh_hant": "奧古烷",
+  "zh_hans": "奥古烷",
+  "cas": "131812-67-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/okoumal"
+ },
+ {
+  "name": "Olibanum essential oil",
+  "zh_hant": "乳香油",
+  "zh_hans": "乳香油",
+  "cas": "8016-36-2",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/olibanum-essential-oil"
+ },
+ {
+  "name": "Olibanum resinoid",
+  "zh_hant": "乳香樹脂",
+  "zh_hans": "乳香香树脂",
+  "cas": "8016-36-2",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/olibanum-resinoid"
+ },
+ {
+  "name": "Opoponax essential oil",
+  "zh_hant": "紅沒藥油",
+  "zh_hans": "红没药油",
+  "cas": "8021-36-1",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/opoponax-essential-oil"
+ },
+ {
+  "name": "Orange flower absolute",
+  "zh_hant": "苦橙花原精",
+  "zh_hans": "橙花净油",
+  "cas": "8016-38-4",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/orange-flower-absolute"
+ },
+ {
+  "name": "Oranger crystals",
+  "zh_hant": "β-萘乙酮",
+  "zh_hans": "β-萘乙酮",
+  "cas": "93-08-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/oranger-crystals"
+ },
+ {
+  "name": "Orris butter",
+  "zh_hant": "鳶尾根脂",
+  "zh_hans": "鸢尾凝脂",
+  "cas": "8002-73-1",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/orris-butter"
+ },
+ {
+  "name": "Osyrol",
+  "zh_hant": "檀香醚",
+  "zh_hans": "檀香醚",
+  "cas": "41890-92-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/osyrol"
+ },
+ {
+  "name": "Oxane",
+  "zh_hant": "西番蓮硫醚",
+  "zh_hans": "西番莲硫醚",
+  "cas": "59323-76-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/oxane"
+ },
+ {
+  "name": "Oxyoctaline Formate",
+  "zh_hant": "甲酸-1,3,6,7-四甲基雙環[4.4.0]癸-7-烯-2-基酯",
+  "zh_hans": "甲酸-1,3,6,7-四甲基双环[4.4.0]癸-7-烯-2-基酯",
+  "cas": "65405-72-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/oxyoctaline-formate"
+ },
+ {
+  "name": "Ozofleur",
+  "zh_hant": "1-乙氧基-4-(2-甲基丁-2-基)環己烷",
+  "zh_hans": "1-乙氧基-4-(2-甲基丁-2-基)环己烷",
+  "cas": "181258-87-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ozofleur"
+ },
+ {
+  "name": "Ozonil",
+  "zh_hant": "2-十三烯腈",
+  "zh_hans": "2-十三烯腈",
+  "cas": "22629-49-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ozonil"
+ },
+ {
+  "name": "p-Cresyl acetate",
+  "zh_hant": "乙酸對甲酚酯",
+  "zh_hans": "乙酸对甲酚酯",
+  "cas": "140-39-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/p-cresyl-acetate"
+ },
+ {
+  "name": "p-Cresyl isobutyrate",
+  "zh_hant": "異丁酸對甲苯酯",
+  "zh_hans": "异丁酸对甲苯酯",
+  "cas": "103-93-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/p-cresyl-isobutyrate"
+ },
+ {
+  "name": "p-Cresyl methyl ether",
+  "zh_hant": "對甲酚甲醚",
+  "zh_hans": "对甲酚甲醚",
+  "cas": "104-93-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/p-cresyl-methyl-ether"
+ },
+ {
+  "name": "p-Cresyl phenylacetate",
+  "zh_hant": "苯乙酸對甲酚酯",
+  "zh_hans": "苯乙酸对甲酚酯",
+  "cas": "101-94-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/p-cresyl-phenylacetate"
+ },
+ {
+  "name": "p-Cymene",
+  "zh_hant": "對繖花烴",
+  "zh_hans": "对伞花烃",
+  "cas": "99-87-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/p-cymene"
+ },
+ {
+  "name": "p-Methylacetophenone",
+  "zh_hant": "對甲基苯乙酮",
+  "zh_hans": "对甲基苯乙酮",
+  "cas": "122-00-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/p-methylacetophenone"
+ },
+ {
+  "name": "Palmarosa essential oil",
+  "zh_hant": "玫瑰草油",
+  "zh_hans": "玫瑰草油",
+  "cas": "8014-19-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/palmarosa-essential-oil"
+ },
+ {
+  "name": "para-Cresol",
+  "zh_hant": "對甲酚",
+  "zh_hans": "对甲酚",
+  "cas": "106-44-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/para-cresol"
+ },
+ {
+  "name": "Paradisamide",
+  "zh_hant": "水果醯胺",
+  "zh_hans": "水果酰胺",
+  "cas": "406488-30-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/paradisamide"
+ },
+ {
+  "name": "Parmanyl",
+  "zh_hant": "3-(順-3-己烯氧基)丙腈",
+  "zh_hans": "3-(顺-3-己烯氧基)丙腈",
+  "cas": "142653-61-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/parmanyl"
+ },
+ {
+  "name": "Patchouli alcohol",
+  "zh_hant": "廣藿香醇",
+  "zh_hans": "广藿香醇",
+  "cas": "5986-55-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/patchouli-alcohol"
+ },
+ {
+  "name": "Patchouli essential oil",
+  "zh_hant": "廣藿香油",
+  "zh_hans": "广藿香油",
+  "cas": "8014-09-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/patchouli-essential-oil"
+ },
+ {
+  "name": "Pentyl acetate",
+  "zh_hant": "乙酸戊酯",
+  "zh_hans": "乙酸戊酯",
+  "cas": "628-63-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/pentyl-acetate"
+ },
+ {
+  "name": "Peomosa",
+  "zh_hant": "鄰甲基苯乙醇",
+  "zh_hans": "邻甲基苯乙醇",
+  "cas": "19819-98-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/peomosa"
+ },
+ {
+  "name": "Peonile",
+  "zh_hant": "牡丹腈",
+  "zh_hans": "牡丹腈",
+  "cas": "10461-98-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/peonile"
+ },
+ {
+  "name": "Peppermint essential oil",
+  "zh_hant": "胡椒薄荷油",
+  "zh_hans": "椒样薄荷油",
+  "cas": "8006-90-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/peppermint-essential-oil"
+ },
+ {
+  "name": "Pepperwood",
+  "zh_hant": "N,N-二甲基胺基甲酸芳樟酯",
+  "zh_hans": "N,N-二甲基氨基甲酸芳樟酯",
+  "cas": "67643-70-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/pepperwood"
+ },
+ {
+  "name": "Peru balsam",
+  "zh_hant": "秘魯香脂",
+  "zh_hans": "秘鲁香脂",
+  "cas": "8007-00-9",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/peru-balsam"
+ },
+ {
+  "name": "Petitgrain essential oil",
+  "zh_hant": "苦橙葉油",
+  "zh_hans": "橙叶油",
+  "cas": "8014-17-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/petitgrain-essential-oil"
+ },
+ {
+  "name": "Pharaone",
+  "zh_hant": "法老酮",
+  "zh_hans": "法老酮",
+  "cas": "313973-37-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/pharaone"
+ },
+ {
+  "name": "Phenethyl butyrate",
+  "zh_hant": "丁酸苯乙酯",
+  "zh_hans": "丁酸苯乙酯",
+  "cas": "103-52-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenethyl-butyrate"
+ },
+ {
+  "name": "Phenethyl cinnamate",
+  "zh_hant": "肉桂酸苯乙酯",
+  "zh_hans": "肉桂酸苯乙酯",
+  "cas": "103-53-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenethyl-cinnamate"
+ },
+ {
+  "name": "Phenethyl isoamyl ether",
+  "zh_hant": "苯乙基異戊基醚",
+  "zh_hans": "苯乙基异戊基醚",
+  "cas": "56011-02-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenethyl-isoamyl-ether"
+ },
+ {
+  "name": "Phenethyl isobutyrate",
+  "zh_hant": "異丁酸苯乙酯",
+  "zh_hans": "异丁酸苯乙酯",
+  "cas": "103-48-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenethyl-isobutyrate"
+ },
+ {
+  "name": "Phenethyl phenylacetate",
+  "zh_hant": "苯乙酸苯乙酯",
+  "zh_hans": "苯乙酸苯乙酯",
+  "cas": "102-20-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenethyl-phenylacetate"
+ },
+ {
+  "name": "Phenethyl propionate",
+  "zh_hant": "丙酸苯乙酯",
+  "zh_hans": "丙酸苯乙酯",
+  "cas": "122-70-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenethyl-propionate"
+ },
+ {
+  "name": "Phenoxanol",
+  "zh_hant": "苯樂戊醇",
+  "zh_hans": "苯乐戊醇",
+  "cas": "55066-48-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenoxanol"
+ },
+ {
+  "name": "Phenoxyethanol",
+  "zh_hant": "苯氧乙醇",
+  "zh_hans": "苯氧乙醇",
+  "cas": "122-99-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenoxyethanol"
+ },
+ {
+  "name": "Phenoxyethyl isobutyrate",
+  "zh_hant": "異丁酸苯氧乙酯",
+  "zh_hans": "异丁酸苯氧乙酯",
+  "cas": "103-60-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenoxyethyl-isobutyrate"
+ },
+ {
+  "name": "Phenyl Ethyl Salicylate",
+  "zh_hant": "水楊酸苯乙酯",
+  "zh_hans": "水杨酸苯乙酯",
+  "cas": "87-22-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenyl-ethyl-salicylate"
+ },
+ {
+  "name": "Phenyl Propyl Alcohol",
+  "zh_hant": "3-苯丙醇",
+  "zh_hans": "3-苯丙醇",
+  "cas": "122-97-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenyl-propyl-alcohol"
+ },
+ {
+  "name": "Phenylacetaldehyde",
+  "zh_hant": "苯乙醛",
+  "zh_hans": "苯乙醛",
+  "cas": "122-78-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylacetaldehyde"
+ },
+ {
+  "name": "Phenylacetaldehyde dimethyl acetal",
+  "zh_hant": "苯乙醛二甲縮醛",
+  "zh_hans": "苯乙醛二甲缩醛",
+  "cas": "101-48-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylacetaldehyde-dimethyl-acetal"
+ },
+ {
+  "name": "Phenylacetic acid",
+  "zh_hant": "苯乙酸",
+  "zh_hans": "苯乙酸",
+  "cas": "103-82-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylacetic-acid"
+ },
+ {
+  "name": "Phenylethyl 2-methylbutyrate",
+  "zh_hant": "2-甲基丁酸苯乙酯",
+  "zh_hans": "2-甲基丁酸苯乙酯",
+  "cas": "24817-51-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylethyl-2-methylbutyrate"
+ },
+ {
+  "name": "Phenylethyl acetate",
+  "zh_hant": "乙酸苯乙酯",
+  "zh_hans": "乙酸苯乙酯",
+  "cas": "103-45-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylethyl-acetate"
+ },
+ {
+  "name": "Phenylethyl alcohol",
+  "zh_hant": "苯乙醇",
+  "zh_hans": "苯乙醇",
+  "cas": "60-12-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylethyl-alcohol"
+ },
+ {
+  "name": "Phenylethyl formate",
+  "zh_hant": "甲酸苯乙酯",
+  "zh_hans": "甲酸苯乙酯",
+  "cas": "104-62-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylethyl-formate"
+ },
+ {
+  "name": "Phenylethyl methyl ether",
+  "zh_hant": "苯乙基甲醚",
+  "zh_hans": "苯乙基甲醚",
+  "cas": "3558-60-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylethyl-methyl-ether"
+ },
+ {
+  "name": "Phenylethyl tiglate",
+  "zh_hant": "惕各酸苯乙酯",
+  "zh_hans": "惕各酸苯乙酯",
+  "cas": "55719-85-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylethyl-tiglate"
+ },
+ {
+  "name": "Phenylpropyl acetate",
+  "zh_hant": "乙酸-3-苯丙酯",
+  "zh_hans": "乙酸-3-苯丙酯",
+  "cas": "122-72-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylpropyl-acetate"
+ },
+ {
+  "name": "Phenylpropyl aldehyde",
+  "zh_hant": "苯丙醛",
+  "zh_hans": "苯丙醛",
+  "cas": "104-53-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phenylpropyl-aldehyde"
+ },
+ {
+  "name": "Phytol",
+  "zh_hant": "植醇",
+  "zh_hans": "植醇",
+  "cas": "150-86-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/phytol"
+ },
+ {
+  "name": "Piconia",
+  "zh_hant": "異長葉烷酮",
+  "zh_hans": "异长叶烷酮",
+  "cas": "23787-90-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/piconia"
+ },
+ {
+  "name": "Pink pepper essential oil",
+  "zh_hant": "粉紅胡椒油",
+  "zh_hans": "加州胡椒油",
+  "cas": "68917-52-2",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/pink-pepper-essential-oil"
+ },
+ {
+  "name": "Pinoacetaldehyde",
+  "zh_hant": "蒎乙醛",
+  "zh_hans": "蒎乙醛",
+  "cas": "33885-51-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/pinoacetaldehyde"
+ },
+ {
+  "name": "Pinocarveol",
+  "zh_hant": "松香芹醇",
+  "zh_hans": "松香芹醇",
+  "cas": "5947-36-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/pinocarveol"
+ },
+ {
+  "name": "Piperonyl acetate",
+  "zh_hant": "乙酸胡椒醇酯",
+  "zh_hans": "乙酸胡椒醇酯",
+  "cas": "326-61-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/piperonyl-acetate"
+ },
+ {
+  "name": "Plicatone",
+  "zh_hant": "普利卡酮",
+  "zh_hans": "普利卡酮",
+  "cas": "41724-19-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/plicatone"
+ },
+ {
+  "name": "Polysantol",
+  "zh_hant": "聚檀香醇",
+  "zh_hans": "聚檀香醇",
+  "cas": "107898-54-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/polysantol"
+ },
+ {
+  "name": "Polywood",
+  "zh_hant": "乙酸十氫-5,5,8a-三甲基-2-萘酯",
+  "zh_hans": "乙酸十氢-5,5,8a-三甲基-2-萘酯",
+  "cas": "24238-95-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/polywood"
+ },
+ {
+  "name": "Pomarose",
+  "zh_hant": "(2E,5Z)-5,6,7-三甲基辛-2,5-二烯-4-酮",
+  "zh_hans": "(2E,5Z)-5,6,7-三甲基辛-2,5-二烯-4-酮",
+  "cas": "357650-26-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/pomarose"
+ },
+ {
+  "name": "Potato Pyrazine",
+  "zh_hant": "2,3,5-三甲基吡嗪",
+  "zh_hans": "2,3,5-三甲基吡嗪",
+  "cas": "14667-55-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/potato-pyrazine"
+ },
+ {
+  "name": "Precyclemone B",
+  "zh_hant": "甲基柑青醛",
+  "zh_hans": "甲基柑青醛",
+  "cas": "52474-60-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/precyclemone-b"
+ },
+ {
+  "name": "Prenyl acetate",
+  "zh_hant": "梨醇酯",
+  "zh_hans": "梨醇酯",
+  "cas": "1191-16-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/prenyl-acetate"
+ },
+ {
+  "name": "Profarnesol",
+  "zh_hant": "原法尼醇",
+  "zh_hans": "原法尼醇",
+  "cas": "24048-14-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/profarnesol"
+ },
+ {
+  "name": "Propylene glycol",
+  "zh_hant": "丙二醇",
+  "zh_hans": "丙二醇",
+  "cas": "57-55-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/propylene-glycol"
+ },
+ {
+  "name": "Pyridine",
+  "zh_hant": "吡啶",
+  "zh_hans": "吡啶",
+  "cas": "110-86-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/pyridine"
+ },
+ {
+  "name": "Raspberry ketone",
+  "zh_hant": "覆盆子酮",
+  "zh_hans": "覆盆子酮",
+  "cas": "5471-51-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/raspberry-ketone"
+ },
+ {
+  "name": "Reseda Body",
+  "zh_hant": "2-苄基-4,4,6-三甲基-1,3-二噁烷",
+  "zh_hans": "2-苄基-4,4,6-三甲基-1,3-二噁烷",
+  "cas": "67633-94-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/reseda-body"
+ },
+ {
+  "name": "Rhodinol",
+  "zh_hant": "玫瑰醇",
+  "zh_hans": "玫瑰醇",
+  "cas": "141-25-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/rhodinol"
+ },
+ {
+  "name": "Rhodinyl acetate",
+  "zh_hant": "乙酸玫瑰醇酯",
+  "zh_hans": "乙酸玫瑰醇酯",
+  "cas": "141-11-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/rhodinyl-acetate"
+ },
+ {
+  "name": "Rhubafuran",
+  "zh_hant": "大黃呋喃",
+  "zh_hans": "大黄呋喃",
+  "cas": "82461-14-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/rhubafuran"
+ },
+ {
+  "name": "Rhubofix",
+  "zh_hant": "胡椒醚",
+  "zh_hans": "胡椒醚",
+  "cas": "41816-03-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/rhubofix"
+ },
+ {
+  "name": "Roman chamomile essential oil",
+  "zh_hant": "羅馬洋甘菊精油",
+  "zh_hans": "罗马洋甘菊精油",
+  "cas": "8015-92-7",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/roman-chamomile-essential-oil"
+ },
+ {
+  "name": "Romandolide",
+  "zh_hant": "羅曼麝香",
+  "zh_hans": "罗曼麝香",
+  "cas": "236391-76-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/romandolide"
+ },
+ {
+  "name": "Romascone",
+  "zh_hant": "2,2-二甲基-6-亞甲基環己烷甲酸甲酯",
+  "zh_hans": "2,2-二甲基-6-亚甲基环己烷甲酸甲酯",
+  "cas": "81752-87-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/romascone"
+ },
+ {
+  "name": "Rosacetol",
+  "zh_hant": "結晶玫瑰",
+  "zh_hans": "结晶玫瑰",
+  "cas": "90-17-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/rosacetol"
+ },
+ {
+  "name": "Rosaphen",
+  "zh_hant": "2-甲基-5-苯基戊醇",
+  "zh_hans": "2-甲基-5-苯基戊醇",
+  "cas": "25634-93-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/rosaphen"
+ },
+ {
+  "name": "Rose absolute",
+  "zh_hant": "玫瑰原精",
+  "zh_hans": "玫瑰净油",
+  "cas": "90106-38-0",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/rose-absolute"
+ },
+ {
+  "name": "Rose damascena absolute",
+  "zh_hant": "大馬士革玫瑰原精",
+  "zh_hans": "大马士革玫瑰净油",
+  "cas": "8007-01-0",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/rose-damascena-absolute"
+ },
+ {
+  "name": "Rose essential oil",
+  "zh_hant": "玫瑰油",
+  "zh_hans": "玫瑰油",
+  "cas": "8007-01-0",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/rose-essential-oil"
+ },
+ {
+  "name": "Rose oxide",
+  "zh_hant": "玫瑰醚",
+  "zh_hans": "玫瑰醚",
+  "cas": "16409-43-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/rose-oxide"
+ },
+ {
+  "name": "Rose petal acetate",
+  "zh_hant": "乙酸-9-癸烯酯",
+  "zh_hans": "乙酸-9-癸烯酯",
+  "cas": "50816-18-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/rose-petal-acetate"
+ },
+ {
+  "name": "Rosemary essential oil",
+  "zh_hant": "迷迭香油",
+  "zh_hans": "迷迭香油",
+  "cas": "8000-25-7",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/rosemary-essential-oil"
+ },
+ {
+  "name": "Rosewood essential oil",
+  "zh_hant": "花梨木油",
+  "zh_hans": "玫瑰木油",
+  "cas": "8015-77-8",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/rosewood-essential-oil"
+ },
+ {
+  "name": "Rosyrane Super",
+  "zh_hant": "玫瑰吡喃",
+  "zh_hans": "玫瑰吡喃",
+  "cas": "60335-71-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/rosyrane-super"
+ },
+ {
+  "name": "Sabinene",
+  "zh_hant": "檜烯",
+  "zh_hans": "桧烯",
+  "cas": "2009-00-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/sabinene"
+ },
+ {
+  "name": "Safraleine",
+  "zh_hant": "藏花茚",
+  "zh_hans": "藏花茚",
+  "cas": "54440-17-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/safraleine"
+ },
+ {
+  "name": "Safranal",
+  "zh_hant": "番紅花醛",
+  "zh_hans": "藏红花醛",
+  "cas": "116-26-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/safranal"
+ },
+ {
+  "name": "Sage essential oil",
+  "zh_hant": "鼠尾草油",
+  "zh_hans": "鼠尾草油",
+  "cas": "8022-56-8",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/sage-essential-oil"
+ },
+ {
+  "name": "Salicynalva",
+  "zh_hant": "2-苯基己腈",
+  "zh_hans": "2-苯基己腈",
+  "cas": "3508-98-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/salicynalva"
+ },
+ {
+  "name": "Sandalore",
+  "zh_hant": "檀香210",
+  "zh_hans": "檀香210",
+  "cas": "65113-99-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/sandalore"
+ },
+ {
+  "name": "Sandalwood essential oil",
+  "zh_hant": "檀香油",
+  "zh_hans": "檀香油",
+  "cas": "8006-87-9",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/sandalwood-essential-oil"
+ },
+ {
+  "name": "Sandalwood essential oil (Australian)",
+  "zh_hant": "澳洲檀香油",
+  "zh_hans": "澳洲檀香油",
+  "cas": "8024-35-9",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/sandalwood-essential-oil-australian"
+ },
+ {
+  "name": "Sanderol",
+  "zh_hant": "檀香803",
+  "zh_hans": "檀香803",
+  "cas": "66068-84-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/sanderol"
+ },
+ {
+  "name": "Scentenal",
+  "zh_hant": "青風醛",
+  "zh_hans": "青风醛",
+  "cas": "86803-90-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/scentenal"
+ },
+ {
+  "name": "Sclareolate",
+  "zh_hant": "香紫蘇酯",
+  "zh_hans": "香紫苏酯",
+  "cas": "319002-92-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/sclareolate"
+ },
+ {
+  "name": "Seychellene",
+  "zh_hant": "塞席爾烯",
+  "zh_hans": "塞舌尔烯",
+  "cas": "20085-93-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/seychellene"
+ },
+ {
+  "name": "Silvial",
+  "zh_hant": "西維醛",
+  "zh_hans": "西维醛",
+  "cas": "6658-48-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/silvial"
+ },
+ {
+  "name": "Skatole",
+  "zh_hant": "糞臭素",
+  "zh_hans": "粪臭素",
+  "cas": "83-34-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/skatole"
+ },
+ {
+  "name": "Spearmint essential oil",
+  "zh_hant": "綠薄荷油",
+  "zh_hans": "留兰香油",
+  "cas": "8008-79-5",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/spearmint-essential-oil"
+ },
+ {
+  "name": "Spike lavender essential oil",
+  "zh_hant": "穗花薰衣草油",
+  "zh_hans": "穗薰衣草油",
+  "cas": "8016-78-2",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/spike-lavender-essential-oil"
+ },
+ {
+  "name": "Spirambrene",
+  "zh_hant": "香辣醚",
+  "zh_hans": "香辣醚",
+  "cas": "121251-67-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/spirambrene"
+ },
+ {
+  "name": "Spirogalbanone",
+  "zh_hant": "螺環格蓬酮",
+  "zh_hans": "螺环格蓬酮",
+  "cas": "224031-70-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/spirogalbanone"
+ },
+ {
+  "name": "Star anise essential oil",
+  "zh_hant": "八角茴香油",
+  "zh_hans": "八角茴香油",
+  "cas": "68952-43-2",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/star-anise-essential-oil"
+ },
+ {
+  "name": "Stemone",
+  "zh_hant": "欖青酮",
+  "zh_hans": "榄青酮",
+  "cas": "22457-23-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/stemone"
+ },
+ {
+  "name": "Strawberry aldehyde (Aldehyde C-16)",
+  "zh_hant": "楊梅醛",
+  "zh_hans": "杨梅醛",
+  "cas": "77-83-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/strawberry-aldehyde-aldehyde-c-16"
+ },
+ {
+  "name": "Styrallyl Acetate",
+  "zh_hant": "乙酸蘇合香酯",
+  "zh_hans": "乙酸苏合香酯",
+  "cas": "93-92-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/styrallyl-acetate"
+ },
+ {
+  "name": "Styralyl Alcohol",
+  "zh_hant": "蘇合香醇",
+  "zh_hans": "苏合香醇",
+  "cas": "98-85-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/styralyl-alcohol"
+ },
+ {
+  "name": "Styrax resinoid",
+  "zh_hant": "蘇合香樹脂",
+  "zh_hans": "苏合香香树脂",
+  "cas": "8046-19-3",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/styrax-resinoid"
+ },
+ {
+  "name": "Sulfurol",
+  "zh_hant": "4-甲基-5-羥乙基噻唑",
+  "zh_hans": "4-甲基-5-羟乙基噻唑",
+  "cas": "137-00-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/sulfurol"
+ },
+ {
+  "name": "Super Muguet",
+  "zh_hant": "6-乙基-3-甲基-6-辛烯-1-醇",
+  "zh_hans": "6-乙基-3-甲基-6-辛烯-1-醇",
+  "cas": "26330-65-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/super-muguet"
+ },
+ {
+  "name": "Sweet orange essential oil",
+  "zh_hant": "甜橙油",
+  "zh_hans": "甜橙油",
+  "cas": "8028-48-6",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/sweet-orange-essential-oil"
+ },
+ {
+  "name": "Sweet orange terpenes",
+  "zh_hant": "甜橙油萜烯",
+  "zh_hans": "甜橙油萜烯",
+  "cas": "68647-72-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/sweet-orange-terpenes"
+ },
+ {
+  "name": "Tagetes essential oil",
+  "zh_hant": "萬壽菊油（印加孔雀草）",
+  "zh_hans": "万寿菊油（印加孔雀草）",
+  "cas": "8016-84-0",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/tagetes-essential-oil"
+ },
+ {
+  "name": "Tangerine essential oil",
+  "zh_hant": "紅橘油",
+  "zh_hans": "红橘油",
+  "cas": "8016-85-1",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/tangerine-essential-oil"
+ },
+ {
+  "name": "Tangerinol",
+  "zh_hant": "乙酸6,10-二甲基-5,9-十一碳二烯-2-酯",
+  "zh_hans": "乙酸6,10-二甲基-5,9-十一碳二烯-2-酯",
+  "cas": "91482-37-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/tangerinol"
+ },
+ {
+  "name": "Tarragon essential oil",
+  "zh_hant": "龍艾油",
+  "zh_hans": "龙蒿油",
+  "cas": "8016-88-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/tarragon-essential-oil"
+ },
+ {
+  "name": "Terpinen-4-ol",
+  "zh_hant": "4-萜品醇",
+  "zh_hans": "4-松油醇",
+  "cas": "562-74-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/terpinen-4-ol"
+ },
+ {
+  "name": "Terpinolene",
+  "zh_hant": "異松油烯",
+  "zh_hans": "异松油烯",
+  "cas": "586-62-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/terpinolene"
+ },
+ {
+  "name": "Terpinyl acetate",
+  "zh_hant": "乙酸萜品酯",
+  "zh_hans": "乙酸松油酯",
+  "cas": "80-26-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/terpinyl-acetate"
+ },
+ {
+  "name": "Terrasol",
+  "zh_hant": "2-乙基葑醇",
+  "zh_hans": "2-乙基葑醇",
+  "cas": "18368-91-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/terrasol"
+ },
+ {
+  "name": "Tetrahydro Linalool",
+  "zh_hant": "四氫芳樟醇",
+  "zh_hans": "四氢芳樟醇",
+  "cas": "78-69-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/tetrahydro-linalool"
+ },
+ {
+  "name": "Tetrahydro Muguol",
+  "zh_hant": "3,7-二甲基辛烯-2-醇",
+  "zh_hans": "3,7-二甲基辛烯-2-醇",
+  "cas": "41678-36-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/tetrahydro-muguol"
+ },
+ {
+  "name": "Tetrahydrogeraniol",
+  "zh_hant": "四氫香葉醇",
+  "zh_hans": "四氢香叶醇",
+  "cas": "106-21-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/tetrahydrogeraniol"
+ },
+ {
+  "name": "Theaspirane",
+  "zh_hant": "茶螺烷",
+  "zh_hans": "茶螺烷",
+  "cas": "36431-72-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/theaspirane"
+ },
+ {
+  "name": "Thesaron",
+  "zh_hant": "2,2,6-三甲基環己烷甲酸乙酯",
+  "zh_hans": "2,2,6-三甲基环己烷甲酸乙酯",
+  "cas": "22471-55-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/thesaron"
+ },
+ {
+  "name": "Thiomenthone",
+  "zh_hant": "硫代薄荷酮",
+  "zh_hans": "硫代薄荷酮",
+  "cas": "38462-22-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/thiomenthone"
+ },
+ {
+  "name": "Thyme essential oil",
+  "zh_hant": "百里香油",
+  "zh_hans": "百里香油",
+  "cas": "8007-46-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/thyme-essential-oil"
+ },
+ {
+  "name": "Thymol",
+  "zh_hant": "百里香酚",
+  "zh_hans": "百里香酚",
+  "cas": "89-83-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/thymol"
+ },
+ {
+  "name": "Timberol",
+  "zh_hant": "特木倍醇",
+  "zh_hans": "特木倍醇",
+  "cas": "70788-30-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/timberol"
+ },
+ {
+  "name": "Tobacco absolute",
+  "zh_hant": "菸草原精",
+  "zh_hans": "烟草净油",
+  "cas": "8037-19-2",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/tobacco-absolute"
+ },
+ {
+  "name": "Tolualdehyde (mixed isomers)",
+  "zh_hant": "甲基苯甲醛",
+  "zh_hans": "甲基苯甲醛",
+  "cas": "1334-78-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/tolualdehyde-mixed-isomers"
+ },
+ {
+  "name": "Tonalide",
+  "zh_hant": "吐納麝香",
+  "zh_hans": "吐纳麝香",
+  "cas": "21145-77-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/tonalide"
+ },
+ {
+  "name": "Tonka bean absolute",
+  "zh_hant": "零陵香豆原精",
+  "zh_hans": "零陵香豆净油",
+  "cas": "8024-04-2",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/tonka-bean-absolute"
+ },
+ {
+  "name": "Tonka bean resinoid",
+  "zh_hant": "零陵香豆樹脂",
+  "zh_hans": "零陵香豆树脂",
+  "cas": "8046-22-8",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/tonka-bean-resinoid"
+ },
+ {
+  "name": "trans-2,cis-6-Nonadienal",
+  "zh_hant": "反-2,順-6-壬二烯醛",
+  "zh_hans": "反-2,顺-6-壬二烯醛",
+  "cas": "557-48-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/trans-2-cis-6-nonadienal"
+ },
+ {
+  "name": "trans-2-Decenal",
+  "zh_hant": "反-2-癸烯醛",
+  "zh_hans": "反-2-癸烯醛",
+  "cas": "3913-81-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/trans-2-decenal"
+ },
+ {
+  "name": "trans-2-Dodecenal",
+  "zh_hant": "反-2-十二烯醛",
+  "zh_hans": "反-2-十二烯醛",
+  "cas": "20407-84-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/trans-2-dodecenal"
+ },
+ {
+  "name": "trans-2-Hexenol",
+  "zh_hant": "反式-2-己烯醇",
+  "zh_hans": "反式-2-己烯醇",
+  "cas": "928-95-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/trans-2-hexenol"
+ },
+ {
+  "name": "trans-2-Octenal",
+  "zh_hant": "反-2-辛烯醛",
+  "zh_hans": "反-2-辛烯醛",
+  "cas": "2548-87-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/trans-2-octenal"
+ },
+ {
+  "name": "trans-4-Decenal",
+  "zh_hant": "反-4-癸烯醛",
+  "zh_hans": "反-4-癸烯醛",
+  "cas": "65405-70-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/trans-4-decenal"
+ },
+ {
+  "name": "Traseolide",
+  "zh_hant": "特拉斯麝香",
+  "zh_hans": "特拉斯麝香",
+  "cas": "68140-48-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/traseolide"
+ },
+ {
+  "name": "Treemoss absolute",
+  "zh_hant": "樹苔原精",
+  "zh_hans": "树苔净油",
+  "cas": "68648-41-9",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/treemoss-absolute"
+ },
+ {
+  "name": "Trepanol",
+  "zh_hant": "9-癸烯-1-醇",
+  "zh_hans": "9-癸烯-1-醇",
+  "cas": "13019-22-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/trepanol"
+ },
+ {
+  "name": "Triethyl Citrate",
+  "zh_hant": "檸檬酸三乙酯",
+  "zh_hans": "柠檬酸三乙酯",
+  "cas": "77-93-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/triethyl-citrate"
+ },
+ {
+  "name": "Trifernal",
+  "zh_hant": "3-苯基丁醛",
+  "zh_hans": "3-苯基丁醛",
+  "cas": "16251-77-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/trifernal"
+ },
+ {
+  "name": "Trimofix O",
+  "zh_hant": "舒牟馥",
+  "zh_hans": "舒牟馥",
+  "cas": "144020-22-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/trimofix-o"
+ },
+ {
+  "name": "Tuberose absolute",
+  "zh_hant": "晚香玉原精",
+  "zh_hans": "晚香玉净油",
+  "cas": "8024-05-3",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/tuberose-absolute"
+ },
+ {
+  "name": "Turpentine essential oil",
+  "zh_hant": "水蒸氣蒸餾松節油",
+  "zh_hans": "水蒸气蒸馏松节油",
+  "cas": "8006-64-2",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/turpentine-essential-oil"
+ },
+ {
+  "name": "Undecatriene",
+  "zh_hant": "1,3,5-十一碳三烯",
+  "zh_hans": "1,3,5-十一碳三烯",
+  "cas": "16356-11-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/undecatriene"
+ },
+ {
+  "name": "Undecavertol",
+  "zh_hant": "甲基癸烯醇",
+  "zh_hans": "甲基癸烯醇",
+  "cas": "81782-77-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/undecavertol"
+ },
+ {
+  "name": "Valencene",
+  "zh_hant": "瓦倫西亞橘烯",
+  "zh_hans": "巴伦西亚橘烯",
+  "cas": "4630-07-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/valencene"
+ },
+ {
+  "name": "Valeraldehyde",
+  "zh_hant": "戊醛",
+  "zh_hans": "戊醛",
+  "cas": "110-62-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/valeraldehyde"
+ },
+ {
+  "name": "Valeric acid",
+  "zh_hant": "戊酸",
+  "zh_hans": "戊酸",
+  "cas": "109-52-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/valeric-acid"
+ },
+ {
+  "name": "Vanilla resinoid",
+  "zh_hant": "香莢蘭油樹脂",
+  "zh_hans": "香荚兰油树脂",
+  "cas": "8024-06-4",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/vanilla-resinoid"
+ },
+ {
+  "name": "Vanilla tincture",
+  "zh_hant": "香草酊",
+  "zh_hans": "香荚兰豆酊",
+  "cas": "8047-24-3",
+  "kind": "extract",
+  "url": "https://transcent.ai/materials/vanilla-tincture"
+ },
+ {
+  "name": "Vanillin",
+  "zh_hant": "香草醛",
+  "zh_hans": "香兰素",
+  "cas": "121-33-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/vanillin"
+ },
+ {
+  "name": "Vanoris",
+  "zh_hant": "乙酸異壬酯",
+  "zh_hans": "乙酸异壬酯",
+  "cas": "58430-94-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/vanoris"
+ },
+ {
+  "name": "Veloutone",
+  "zh_hant": "凡路酮",
+  "zh_hans": "凡路酮",
+  "cas": "65443-14-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/veloutone"
+ },
+ {
+  "name": "Velvione",
+  "zh_hant": "環十六烯酮",
+  "zh_hans": "环十六烯酮",
+  "cas": "37609-25-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/velvione"
+ },
+ {
+  "name": "Veramoss",
+  "zh_hant": "合成橡木苔",
+  "zh_hans": "合成橡苔",
+  "cas": "4707-47-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/veramoss"
+ },
+ {
+  "name": "Veratraldehyde",
+  "zh_hant": "藜蘆醛",
+  "zh_hans": "藜芦醛",
+  "cas": "120-14-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/veratraldehyde"
+ },
+ {
+  "name": "Verdantiol",
+  "zh_hant": "鈴蘭醛-鄰胺基苯甲酸甲酯席夫鹼",
+  "zh_hans": "铃兰醛-邻氨基苯甲酸甲酯席夫碱",
+  "cas": "91-51-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/verdantiol"
+ },
+ {
+  "name": "Verdol",
+  "zh_hant": "2-第三丁基環己醇",
+  "zh_hans": "2-叔丁基环己醇",
+  "cas": "13491-79-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/verdol"
+ },
+ {
+  "name": "Verdox",
+  "zh_hant": "乙酸鄰第三丁基環己酯",
+  "zh_hans": "乙酸邻叔丁基环己酯",
+  "cas": "88-41-5",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/verdox"
+ },
+ {
+  "name": "Verdyl acetate",
+  "zh_hant": "乙酸三環癸烯酯",
+  "zh_hans": "乙酸三环癸烯酯",
+  "cas": "2500-83-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/verdyl-acetate"
+ },
+ {
+  "name": "Verdyl Propionate",
+  "zh_hant": "丙酸三環癸烯酯",
+  "zh_hans": "丙酸三环癸烯酯",
+  "cas": "17511-60-3",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/verdyl-propionate"
+ },
+ {
+  "name": "Vernaldehyde",
+  "zh_hant": "鮮草醛",
+  "zh_hans": "鲜草醛",
+  "cas": "66327-54-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/vernaldehyde"
+ },
+ {
+  "name": "Vertenex",
+  "zh_hant": "乙酸對第三丁基環己酯",
+  "zh_hans": "乙酸对叔丁基环己酯",
+  "cas": "32210-23-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/vertenex"
+ },
+ {
+  "name": "Vertofix",
+  "zh_hant": "甲基柏木酮",
+  "zh_hans": "甲基柏木酮",
+  "cas": "32388-55-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/vertofix"
+ },
+ {
+  "name": "Vertoliff",
+  "zh_hant": "二甲基-3-環己烯-1-甲醛",
+  "zh_hans": "二甲基-3-环己烯-1-甲醛",
+  "cas": "27939-60-2",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/vertoliff"
+ },
+ {
+  "name": "Vetiver essential oil",
+  "zh_hant": "岩蘭草油",
+  "zh_hans": "香根油",
+  "cas": "8016-96-4",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/vetiver-essential-oil"
+ },
+ {
+  "name": "Vetiverol",
+  "zh_hant": "香根草醇",
+  "zh_hans": "香根醇",
+  "cas": "68129-81-7",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/vetiverol"
+ },
+ {
+  "name": "Vetiveryl acetate",
+  "zh_hant": "乙酸岩蘭酯",
+  "zh_hans": "乙酸香根酯",
+  "cas": "62563-80-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/vetiveryl-acetate"
+ },
+ {
+  "name": "Violet leaf absolute",
+  "zh_hant": "紫羅蘭葉原精",
+  "zh_hans": "紫罗兰叶净油",
+  "cas": "8024-08-6",
+  "kind": "absolute",
+  "url": "https://transcent.ai/materials/violet-leaf-absolute"
+ },
+ {
+  "name": "Violettyne MIP",
+  "zh_hant": "紫羅蘭炔",
+  "zh_hans": "紫罗兰炔",
+  "cas": "166432-52-6",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/violettyne-mip"
+ },
+ {
+  "name": "Violiff",
+  "zh_hant": "碳酸環辛-4-烯-1-基甲酯",
+  "zh_hans": "碳酸环辛-4-烯-1-基甲酯",
+  "cas": "87731-18-8",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/violiff"
+ },
+ {
+  "name": "Vionil",
+  "zh_hant": "2,6-壬二烯腈",
+  "zh_hans": "2,6-壬二烯腈",
+  "cas": "67019-89-0",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/vionil"
+ },
+ {
+  "name": "Vivaldie",
+  "zh_hant": "(3Z)-1-(2-甲基烯丙氧基)-3-己烯",
+  "zh_hans": "(3Z)-1-(2-甲基烯丙氧基)-3-己烯",
+  "cas": "292605-05-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/vivaldie"
+ },
+ {
+  "name": "Wormwood essential oil",
+  "zh_hant": "苦艾油",
+  "zh_hans": "洋艾油",
+  "cas": "8008-93-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/wormwood-essential-oil"
+ },
+ {
+  "name": "Yara yara",
+  "zh_hant": "β-萘甲醚",
+  "zh_hans": "β-萘甲醚",
+  "cas": "93-04-9",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/yara-yara"
+ },
+ {
+  "name": "Ylang ylang essential oil",
+  "zh_hant": "依蘭油",
+  "zh_hans": "依兰油",
+  "cas": "8006-81-3",
+  "kind": "essential oil",
+  "url": "https://transcent.ai/materials/ylang-ylang-essential-oil"
+ },
+ {
+  "name": "Ysamber K",
+  "zh_hant": "(2'S,4'aS,8'aS)-六氫-1',1',5',5'-四甲基螺[1,3-二氧戊環-2,8'(5'H)-[2H-2,4a]甲橋萘]",
+  "zh_hans": "(2'S,4'aS,8'aS)-六氢-1',1',5',5'-四甲基螺[1,3-二氧戊环-2,8'(5'H)-[2H-2,4a]甲桥萘]",
+  "cas": "154171-77-4",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/ysamber-k"
+ },
+ {
+  "name": "Zenolide",
+  "zh_hant": "麝香C-14",
+  "zh_hans": "麝香C-14",
+  "cas": "54982-83-1",
+  "kind": "aroma chemical",
+  "url": "https://transcent.ai/materials/zenolide"
+ }
+]
